@@ -640,5 +640,1734 @@
             "Danny Elfman"
         ],
         "correcta": 0
+    },
+    {
+        "tema": "arte y literatura",
+        "dificultad": "facil",
+        "pregunta": "¿Quién pintó la Mona Lisa?",
+        "opciones": ["Leonardo da Vinci", "Miguel Ángel", "Rafael", "Picasso"],
+        "correcta": 0
+    },
+    {
+        "tema": "arte y literatura",
+        "dificultad": "facil",
+        "pregunta": "¿Quién escribió Don Quijote de la Mancha?",
+        "opciones": [
+            "Miguel de Cervantes",
+            "Lope de Vega",
+            "Quevedo",
+            "García Lorca"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "arte y literatura",
+        "dificultad": "facil",
+        "pregunta": "¿Qué pintora mexicana es famosa por sus autorretratos?",
+        "opciones": [
+            "Frida Kahlo",
+            "Remedios Varo",
+            "María Izquierdo",
+            "Leonora Carrington"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "arte y literatura",
+        "dificultad": "facil",
+        "pregunta": "¿Quién escribió El principito?",
+        "opciones": [
+            "Antoine de Saint-Exupéry",
+            "Julio Verne",
+            "Roald Dahl",
+            "Lewis Carroll"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "arte y literatura",
+        "dificultad": "facil",
+        "pregunta": "¿Qué muñeco de madera creció de nariz al mentir?",
+        "opciones": ["Pinocho", "Geppetto", "Peter Pan", "Pulgarcito"],
+        "correcta": 0
+    },
+    {
+        "tema": "arte y literatura",
+        "dificultad": "media",
+        "pregunta": "¿Quién escribió Cien años de soledad?",
+        "opciones": [
+            "Gabriel García Márquez",
+            "Mario Vargas Llosa",
+            "Julio Cortázar",
+            "Carlos Fuentes"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "arte y literatura",
+        "dificultad": "media",
+        "pregunta": "¿Quién pintó La noche estrellada?",
+        "opciones": [
+            "Vincent van Gogh",
+            "Claude Monet",
+            "Salvador Dalí",
+            "Paul Gauguin"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "arte y literatura",
+        "dificultad": "media",
+        "pregunta": "¿Quién escribió Romeo y Julieta?",
+        "opciones": [
+            "William Shakespeare",
+            "Charles Dickens",
+            "Oscar Wilde",
+            "Molière"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "arte y literatura",
+        "dificultad": "media",
+        "pregunta": "¿Quién escribió Pedro Páramo?",
+        "opciones": [
+            "Juan Rulfo",
+            "Octavio Paz",
+            "Carlos Fuentes",
+            "Juan José Arreola"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "arte y literatura",
+        "dificultad": "media",
+        "pregunta": "¿Quién pintó el Guernica?",
+        "opciones": [
+            "Pablo Picasso",
+            "Joan Miró",
+            "Salvador Dalí",
+            "Francisco de Goya"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "arte y literatura",
+        "dificultad": "dificil",
+        "pregunta": "¿En qué año ganó Octavio Paz el Nobel de Literatura?",
+        "opciones": ["1990", "1982", "2010", "1971"],
+        "correcta": 0
+    },
+    {
+        "tema": "arte y literatura",
+        "dificultad": "dificil",
+        "pregunta": "¿Quién pintó Las meninas?",
+        "opciones": ["Diego Velázquez", "El Greco", "Goya", "Murillo"],
+        "correcta": 0
+    },
+    {
+        "tema": "arte y literatura",
+        "dificultad": "dificil",
+        "pregunta": "¿Quién escribió Crimen y castigo?",
+        "opciones": [
+            "Fiódor Dostoyevski",
+            "León Tolstói",
+            "Antón Chéjov",
+            "Nikolái Gógol"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "arte y literatura",
+        "dificultad": "dificil",
+        "pregunta": "¿Quién pintó La joven de la perla?",
+        "opciones": ["Johannes Vermeer", "Rembrandt", "Rubens", "Caravaggio"],
+        "correcta": 0
+    },
+    {
+        "tema": "arte y literatura",
+        "dificultad": "dificil",
+        "pregunta": "¿Quién escribió La metamorfosis?",
+        "opciones": [
+            "Franz Kafka",
+            "Thomas Mann",
+            "Albert Camus",
+            "Hermann Hesse"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "ciencias",
+        "dificultad": "facil",
+        "pregunta": "¿Qué planeta es conocido como el planeta rojo?",
+        "opciones": ["Marte", "Venus", "Júpiter", "Saturno"],
+        "correcta": 0
+    },
+    {
+        "tema": "ciencias",
+        "dificultad": "facil",
+        "pregunta": "¿Qué planeta es más grande del sistema solar?",
+        "opciones": ["Júpiter", "Venus", "Plutón", "Saturno"],
+        "correcta": 0
+    },
+    {
+        "tema": "ciencias",
+        "dificultad": "media",
+        "pregunta": "¿Cuál es el símbolo químico del oro?",
+        "opciones": ["Au", "Ag", "Or", "Go"],
+        "correcta": 0
+    },
+    {
+        "tema": "ciencias",
+        "dificultad": "dificil",
+        "pregunta": "¿Cuál es el elemento con número atómico 26?",
+        "opciones": ["Hierro", "Cobre", "Níquel", "Zinc"],
+        "correcta": 0
+    },
+    {
+        "tema": "comida",
+        "dificultad": "facil",
+        "pregunta": "¿Cuál es el ingrediente principal del guacamole?",
+        "opciones": ["Aguacate", "Tomate", "Chile", "Limón"],
+        "correcta": 0
+    },
+    {
+        "tema": "comida",
+        "dificultad": "facil",
+        "pregunta": "¿De qué país es originaria la pizza?",
+        "opciones": ["Italia", "Francia", "Grecia", "Estados Unidos"],
+        "correcta": 0
+    },
+    {
+        "tema": "comida",
+        "dificultad": "facil",
+        "pregunta": "¿De qué se hace tradicionalmente la tortilla del centro de México?",
+        "opciones": ["Maíz", "Arroz", "Cebada", "Avena"],
+        "correcta": 0
+    },
+    {
+        "tema": "comida",
+        "dificultad": "facil",
+        "pregunta": "¿De qué fruta se obtienen las pasas?",
+        "opciones": ["Uva", "Ciruela", "Higo", "Dátil"],
+        "correcta": 0
+    },
+    {
+        "tema": "comida",
+        "dificultad": "facil",
+        "pregunta": "¿De qué país es originario el sushi?",
+        "opciones": ["Japón", "China", "Corea", "Tailandia"],
+        "correcta": 0
+    },
+    {
+        "tema": "comida",
+        "dificultad": "media",
+        "pregunta": "¿De qué país es típica la paella?",
+        "opciones": ["España", "Portugal", "Italia", "Argentina"],
+        "correcta": 0
+    },
+    {
+        "tema": "comida",
+        "dificultad": "media",
+        "pregunta": "¿Qué platillo lleva salsa de nogada y granada?",
+        "opciones": [
+            "Chiles en nogada",
+            "Mole poblano",
+            "Pozole",
+            "Cochinita pibil"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "comida",
+        "dificultad": "media",
+        "pregunta": "¿Cuál es el ingrediente principal del hummus?",
+        "opciones": ["Garbanzo", "Lenteja", "Frijol", "Haba"],
+        "correcta": 0
+    },
+    {
+        "tema": "comida",
+        "dificultad": "media",
+        "pregunta": "¿De qué planta se obtiene el tequila?",
+        "opciones": ["Agave azul", "Nopal", "Caña de azúcar", "Sábila"],
+        "correcta": 0
+    },
+    {
+        "tema": "comida",
+        "dificultad": "media",
+        "pregunta": "¿Qué estado mexicano es famoso por la cochinita pibil?",
+        "opciones": ["Yucatán", "Sonora", "Jalisco", "Puebla"],
+        "correcta": 0
+    },
+    {
+        "tema": "comida",
+        "dificultad": "dificil",
+        "pregunta": "¿De qué flor se obtiene el azafrán?",
+        "opciones": ["Crocus sativus", "Jamaica", "Cempasúchil", "Lavanda"],
+        "correcta": 0
+    },
+    {
+        "tema": "comida",
+        "dificultad": "dificil",
+        "pregunta": "¿De qué planta orquídea proviene la vainilla?",
+        "opciones": [
+            "Vanilla planifolia",
+            "Theobroma cacao",
+            "Pimenta dioica",
+            "Cinnamomum verum"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "comida",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué ingrediente principal lleva el miso?",
+        "opciones": ["Soya", "Arroz inflado", "Pescado", "Alga"],
+        "correcta": 0
+    },
+    {
+        "tema": "comida",
+        "dificultad": "dificil",
+        "pregunta": "¿De qué país es originario el ceviche según su tradición más reconocida?",
+        "opciones": ["Perú", "Cuba", "Brasil", "España"],
+        "correcta": 0
+    },
+    {
+        "tema": "comida",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué vitamina destaca en las frutas cítricas?",
+        "opciones": ["Vitamina C", "Vitamina D", "Vitamina B12", "Vitamina K"],
+        "correcta": 0
+    },
+    {
+        "tema": "cultura general",
+        "dificultad": "facil",
+        "pregunta": "¿Cuál es la capital de México?",
+        "opciones": ["Ciudad de México", "Guadalajara", "Monterrey", "Puebla"],
+        "correcta": 0
+    },
+    {
+        "tema": "cultura general",
+        "dificultad": "dificil",
+        "pregunta": "¿Cuál es la capital de Australia?",
+        "opciones": ["Canberra", "Sídney", "Melbourne", "Perth"],
+        "correcta": 0
+    },
+    {
+        "tema": "cultura mexicana",
+        "dificultad": "facil",
+        "pregunta": "¿Qué flor se usa tradicionalmente en el Día de Muertos?",
+        "opciones": ["Cempasúchil", "Rosa", "Girasol", "Tulipán"],
+        "correcta": 0
+    },
+    {
+        "tema": "cultura mexicana",
+        "dificultad": "facil",
+        "pregunta": "¿Qué animal aparece en el escudo nacional devorando una serpiente?",
+        "opciones": ["Águila", "Halcón", "Cóndor", "Jaguar"],
+        "correcta": 0
+    },
+    {
+        "tema": "cultura mexicana",
+        "dificultad": "facil",
+        "pregunta": "¿Cuáles son los colores de la bandera de México?",
+        "opciones": [
+            "Verde, blanco y rojo",
+            "Rojo, blanco y azul",
+            "Verde, amarillo y rojo",
+            "Blanco y azul"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "cultura mexicana",
+        "dificultad": "facil",
+        "pregunta": "¿Qué se rompe en las posadas para sacar dulces?",
+        "opciones": ["Piñata", "Alcancía", "Jarrón", "Farol"],
+        "correcta": 0
+    },
+    {
+        "tema": "cultura mexicana",
+        "dificultad": "facil",
+        "pregunta": "¿Qué leyenda habla de una mujer que llora por sus hijos?",
+        "opciones": ["La Llorona", "La Planchada", "La Malinche", "La Catrina"],
+        "correcta": 0
+    },
+    {
+        "tema": "cultura mexicana",
+        "dificultad": "media",
+        "pregunta": "¿Qué grabador creó la Calavera Garbancera, después llamada Catrina?",
+        "opciones": [
+            "José Guadalupe Posada",
+            "Diego Rivera",
+            "José Clemente Orozco",
+            "Rufino Tamayo"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "cultura mexicana",
+        "dificultad": "media",
+        "pregunta": "¿En qué estado se celebra la Guelaguetza?",
+        "opciones": ["Oaxaca", "Chiapas", "Puebla", "Guerrero"],
+        "correcta": 0
+    },
+    {
+        "tema": "cultura mexicana",
+        "dificultad": "media",
+        "pregunta": "¿Cuántos estados tiene México, sin contar la Ciudad de México?",
+        "opciones": ["31", "32", "30", "29"],
+        "correcta": 0
+    },
+    {
+        "tema": "cultura mexicana",
+        "dificultad": "media",
+        "pregunta": "¿En qué estado está Chichén Itzá?",
+        "opciones": ["Yucatán", "Quintana Roo", "Campeche", "Tabasco"],
+        "correcta": 0
+    },
+    {
+        "tema": "cultura mexicana",
+        "dificultad": "media",
+        "pregunta": "¿De qué estado es originario el mariachi, según la tradición?",
+        "opciones": ["Jalisco", "Veracruz", "Michoacán", "Zacatecas"],
+        "correcta": 0
+    },
+    {
+        "tema": "cultura mexicana",
+        "dificultad": "dificil",
+        "pregunta": "¿En qué estado surgió el rito de los Voladores de Papantla?",
+        "opciones": ["Veracruz", "Hidalgo", "Tlaxcala", "Morelos"],
+        "correcta": 0
+    },
+    {
+        "tema": "cultura mexicana",
+        "dificultad": "dificil",
+        "pregunta": "¿Cuál es el estado más grande de México por superficie?",
+        "opciones": ["Chihuahua", "Sonora", "Coahuila", "Durango"],
+        "correcta": 0
+    },
+    {
+        "tema": "cultura mexicana",
+        "dificultad": "dificil",
+        "pregunta": "¿Cómo se llaman las figuras fantásticas de colores creadas por Pedro Linares?",
+        "opciones": ["Alebrijes", "Nahuales", "Matracas", "Judas"],
+        "correcta": 0
+    },
+    {
+        "tema": "cultura mexicana",
+        "dificultad": "dificil",
+        "pregunta": "¿Cuál es la capital de Nayarit?",
+        "opciones": ["Tepic", "Colima", "Culiacán", "Zacatecas"],
+        "correcta": 0
+    },
+    {
+        "tema": "cultura mexicana",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué pueblo indígena es famoso por su arte con chaquira y estambre?",
+        "opciones": ["Huichol (wixárika)", "Tarahumara", "Maya", "Zapoteco"],
+        "correcta": 0
+    },
+    {
+        "tema": "deportes",
+        "dificultad": "facil",
+        "pregunta": "¿Cuántos jugadores de un equipo de fútbol inician en la cancha?",
+        "opciones": ["11", "9", "10", "12"],
+        "correcta": 0
+    },
+    {
+        "tema": "deportes",
+        "dificultad": "facil",
+        "pregunta": "¿Qué deporte hizo famoso a Michael Jordan?",
+        "opciones": ["Básquetbol", "Béisbol", "Golf", "Boxeo"],
+        "correcta": 0
+    },
+    {
+        "tema": "deportes",
+        "dificultad": "facil",
+        "pregunta": "¿Cuántos aros tiene el símbolo olímpico?",
+        "opciones": ["5", "4", "6", "7"],
+        "correcta": 0
+    },
+    {
+        "tema": "deportes",
+        "dificultad": "facil",
+        "pregunta": "¿En qué deporte se usa un bate?",
+        "opciones": ["Béisbol", "Tenis", "Hockey", "Golf"],
+        "correcta": 0
+    },
+    {
+        "tema": "deportes",
+        "dificultad": "facil",
+        "pregunta": "¿De qué país es el tenista Rafael Nadal?",
+        "opciones": ["España", "Italia", "Argentina", "Francia"],
+        "correcta": 0
+    },
+    {
+        "tema": "deportes",
+        "dificultad": "facil",
+        "pregunta": "¿Cada cuántos años se celebran normalmente los Juegos Olímpicos de Verano?",
+        "opciones": ["4", "2", "3", "5"],
+        "correcta": 0
+    },
+    {
+        "tema": "deportes",
+        "dificultad": "facil",
+        "pregunta": "¿En qué deporte destacó Muhammad Ali?",
+        "opciones": ["Boxeo", "Lucha libre", "Atletismo", "Judo"],
+        "correcta": 0
+    },
+    {
+        "tema": "deportes",
+        "dificultad": "media",
+        "pregunta": "¿Qué país ganó el Mundial de fútbol de 2022?",
+        "opciones": ["Argentina", "Francia", "Brasil", "Croacia"],
+        "correcta": 0
+    },
+    {
+        "tema": "deportes",
+        "dificultad": "media",
+        "pregunta": "¿Cuántos puntos vale un touchdown, sin contar el punto extra?",
+        "opciones": ["6", "3", "7", "5"],
+        "correcta": 0
+    },
+    {
+        "tema": "deportes",
+        "dificultad": "media",
+        "pregunta": "¿Cuánto mide aproximadamente un maratón?",
+        "opciones": ["42 km", "21 km", "36 km", "50 km"],
+        "correcta": 0
+    },
+    {
+        "tema": "deportes",
+        "dificultad": "media",
+        "pregunta": "¿De qué país es el velocista Usain Bolt?",
+        "opciones": ["Jamaica", "Estados Unidos", "Kenia", "Bahamas"],
+        "correcta": 0
+    },
+    {
+        "tema": "deportes",
+        "dificultad": "media",
+        "pregunta": "¿Qué selección varonil ha ganado más Mundiales de fútbol?",
+        "opciones": ["Brasil", "Alemania", "Italia", "Argentina"],
+        "correcta": 0
+    },
+    {
+        "tema": "deportes",
+        "dificultad": "media",
+        "pregunta": "¿Cuántos jugadores por equipo hay en la cancha en voleibol de sala?",
+        "opciones": ["6", "5", "7", "8"],
+        "correcta": 0
+    },
+    {
+        "tema": "deportes",
+        "dificultad": "media",
+        "pregunta": "¿En qué año México fue sede de los Juegos Olímpicos?",
+        "opciones": ["1968", "1970", "1986", "1964"],
+        "correcta": 0
+    },
+    {
+        "tema": "deportes",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué país fue sede del primer Mundial de fútbol en 1930?",
+        "opciones": ["Uruguay", "Brasil", "Italia", "Francia"],
+        "correcta": 0
+    },
+    {
+        "tema": "deportes",
+        "dificultad": "dificil",
+        "pregunta": "¿Cuántas medallas de oro olímpicas ganó Michael Phelps?",
+        "opciones": ["23", "18", "28", "21"],
+        "correcta": 0
+    },
+    {
+        "tema": "deportes",
+        "dificultad": "dificil",
+        "pregunta": "¿Quién inventó el básquetbol?",
+        "opciones": [
+            "James Naismith",
+            "William Morgan",
+            "Abner Doubleday",
+            "Walter Camp"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "deportes",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué gimnasta logró el primer 10 perfecto olímpico en 1976?",
+        "opciones": [
+            "Nadia Comaneci",
+            "Olga Korbut",
+            "Mary Lou Retton",
+            "Larisa Latynina"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "deportes",
+        "dificultad": "dificil",
+        "pregunta": "¿En qué ciudad se celebraron los primeros Juegos Olímpicos modernos?",
+        "opciones": ["Atenas", "París", "Londres", "Roma"],
+        "correcta": 0
+    },
+    {
+        "tema": "deportes",
+        "dificultad": "dificil",
+        "pregunta": "¿En qué Juegos Olímpicos ganó México el oro en fútbol varonil?",
+        "opciones": ["Londres 2012", "Pekín 2008", "Río 2016", "Atlanta 1996"],
+        "correcta": 0
+    },
+    {
+        "tema": "geografia",
+        "dificultad": "facil",
+        "pregunta": "¿Cuál es el océano más grande?",
+        "opciones": ["Pacífico", "Atlántico", "Índico", "Ártico"],
+        "correcta": 0
+    },
+    {
+        "tema": "geografia",
+        "dificultad": "facil",
+        "pregunta": "¿Cuál es la capital de Francia?",
+        "opciones": ["París", "Lyon", "Roma", "Madrid"],
+        "correcta": 0
+    },
+    {
+        "tema": "geografia",
+        "dificultad": "facil",
+        "pregunta": "¿En qué continente está Egipto?",
+        "opciones": ["África", "Asia", "Europa", "Oceanía"],
+        "correcta": 0
+    },
+    {
+        "tema": "geografia",
+        "dificultad": "facil",
+        "pregunta": "¿Cuál es la capital de Japón?",
+        "opciones": ["Tokio", "Kioto", "Osaka", "Seúl"],
+        "correcta": 0
+    },
+    {
+        "tema": "geografia",
+        "dificultad": "facil",
+        "pregunta": "¿Qué país tiene forma de bota?",
+        "opciones": ["Italia", "Grecia", "España", "Portugal"],
+        "correcta": 0
+    },
+    {
+        "tema": "geografia",
+        "dificultad": "media",
+        "pregunta": "¿Cuál es la capital de Canadá?",
+        "opciones": ["Ottawa", "Toronto", "Vancouver", "Montreal"],
+        "correcta": 0
+    },
+    {
+        "tema": "geografia",
+        "dificultad": "media",
+        "pregunta": "¿Cuál es el país más grande por superficie?",
+        "opciones": ["Rusia", "Canadá", "China", "Estados Unidos"],
+        "correcta": 0
+    },
+    {
+        "tema": "geografia",
+        "dificultad": "media",
+        "pregunta": "¿Qué río pasa por Londres?",
+        "opciones": ["Támesis", "Sena", "Danubio", "Rin"],
+        "correcta": 0
+    },
+    {
+        "tema": "geografia",
+        "dificultad": "media",
+        "pregunta": "¿En qué país está Machu Picchu?",
+        "opciones": ["Perú", "Bolivia", "Chile", "Ecuador"],
+        "correcta": 0
+    },
+    {
+        "tema": "geografia",
+        "dificultad": "media",
+        "pregunta": "¿Cuál es la montaña más alta sobre el nivel del mar?",
+        "opciones": ["Everest", "K2", "Aconcagua", "Kilimanjaro"],
+        "correcta": 0
+    },
+    {
+        "tema": "geografia",
+        "dificultad": "dificil",
+        "pregunta": "¿Cuál es el país más pequeño del mundo?",
+        "opciones": ["Ciudad del Vaticano", "Mónaco", "San Marino", "Nauru"],
+        "correcta": 0
+    },
+    {
+        "tema": "geografia",
+        "dificultad": "dificil",
+        "pregunta": "¿Cuál es el lago más profundo del mundo?",
+        "opciones": ["Baikal", "Superior", "Victoria", "Tanganica"],
+        "correcta": 0
+    },
+    {
+        "tema": "geografia",
+        "dificultad": "dificil",
+        "pregunta": "¿Cuál es la capital de Mongolia?",
+        "opciones": ["Ulán Bator", "Astaná", "Taskent", "Biskek"],
+        "correcta": 0
+    },
+    {
+        "tema": "geografia",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué estrecho separa España de Marruecos?",
+        "opciones": ["Gibraltar", "Bósforo", "Magallanes", "Bering"],
+        "correcta": 0
+    },
+    {
+        "tema": "geografia",
+        "dificultad": "dificil",
+        "pregunta": "¿En qué país está la ciudad de Timbuktú?",
+        "opciones": ["Malí", "Níger", "Chad", "Sudán"],
+        "correcta": 0
+    },
+    {
+        "tema": "historia",
+        "dificultad": "facil",
+        "pregunta": "¿En qué año cayó Tenochtitlán ante los españoles?",
+        "opciones": ["1521", "1530", "1540", "1550"],
+        "correcta": 0
+    },
+    {
+        "tema": "historia",
+        "dificultad": "facil",
+        "pregunta": "¿Qué civilización prehispánica construyó Chichén Itzá?",
+        "opciones": ["Mayas", "Aztecas", "Incas", "Olmecas"],
+        "correcta": 0
+    },
+    {
+        "tema": "historia",
+        "dificultad": "facil",
+        "pregunta": "¿Quién dio el Grito de Dolores en 1810?",
+        "opciones": [
+            "Miguel Hidalgo",
+            "Vicente Guerrero",
+            "José María Morelos y Pavón",
+            "Guadalupe Victoria"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "historia",
+        "dificultad": "facil",
+        "pregunta": "¿Quién fue el primer presidente de México?",
+        "opciones": [
+            "Guadalupe Victoria",
+            "Benito Juárez",
+            "Vicente Guerrero",
+            "Agustín de Iturbide"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "historia",
+        "dificultad": "facil",
+        "pregunta": "¿En qué año comenzó la Revolución Mexicana?",
+        "opciones": ["1910", "1810", "1917", "1921"],
+        "correcta": 0
+    },
+    {
+        "tema": "historia",
+        "dificultad": "facil",
+        "pregunta": "¿Qué batalla se conmemora el 5 de mayo?",
+        "opciones": [
+            "La Batalla de Puebla",
+            "La Toma de Zacatecas",
+            "La Batalla de Celaya",
+            "La Batalla de Chapultepec"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "historia",
+        "dificultad": "facil",
+        "pregunta": "¿Qué navegante llegó a América en 1492?",
+        "opciones": [
+            "Cristóbal Colón",
+            "Fernando de Magallanes",
+            "Américo Vespucio",
+            "Vasco da Gama"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "historia",
+        "dificultad": "facil",
+        "pregunta": "¿Qué civilización construyó las pirámides de Guiza?",
+        "opciones": ["Egipcia", "Romana", "Griega", "Persa"],
+        "correcta": 0
+    },
+    {
+        "tema": "historia",
+        "dificultad": "facil",
+        "pregunta": "¿En qué año terminó la Segunda Guerra Mundial?",
+        "opciones": ["1945", "1939", "1918", "1950"],
+        "correcta": 0
+    },
+    {
+        "tema": "historia",
+        "dificultad": "media",
+        "pregunta": "¿En qué año comenzó la Independencia de México?",
+        "opciones": ["1810", "1821", "1857", "1910"],
+        "correcta": 0
+    },
+    {
+        "tema": "historia",
+        "dificultad": "media",
+        "pregunta": "¿Quién encabezó el Segundo Imperio Mexicano entre 1864 y 1867?",
+        "opciones": [
+            "Maximiliano de Habsburgo",
+            "Benito Juárez",
+            "Porfirio Díaz",
+            "Miguel Miramón"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "historia",
+        "dificultad": "media",
+        "pregunta": "¿En qué año se firma la actual constitución de México?",
+        "opciones": ["1917", "1824", "1857", "1968"],
+        "correcta": 0
+    },
+    {
+        "tema": "historia",
+        "dificultad": "media",
+        "pregunta": "¿Qué presidente decretó la expropiación petrolera en 1938?",
+        "opciones": [
+            "Lázaro Cárdenas",
+            "Plutarco Elías Calles",
+            "Manuel Ávila Camacho",
+            "Álvaro Obregón"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "historia",
+        "dificultad": "media",
+        "pregunta": "¿Quién proclamó el Plan de Iguala en 1821?",
+        "opciones": [
+            "Agustín de Iturbide",
+            "Miguel Hidalgo",
+            "Antonio López de Santa Anna",
+            "José María Morelos"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "historia",
+        "dificultad": "media",
+        "pregunta": "¿Contra qué país luchó México en la Batalla de Puebla de 1862?",
+        "opciones": ["Francia", "España", "Estados Unidos", "Inglaterra"],
+        "correcta": 0
+    },
+    {
+        "tema": "historia",
+        "dificultad": "media",
+        "pregunta": "¿En qué año ocurrió la toma de la Bastilla?",
+        "opciones": ["1789", "1776", "1804", "1815"],
+        "correcta": 0
+    },
+    {
+        "tema": "historia",
+        "dificultad": "media",
+        "pregunta": "¿Quién fue la primera persona en pisar la Luna?",
+        "opciones": [
+            "Neil Armstrong",
+            "Buzz Aldrin",
+            "Yuri Gagarin",
+            "Michael Collins"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "historia",
+        "dificultad": "media",
+        "pregunta": "¿En qué año cayó el Muro de Berlín?",
+        "opciones": ["1989", "1985", "1991", "1979"],
+        "correcta": 0
+    },
+    {
+        "tema": "historia",
+        "dificultad": "dificil",
+        "pregunta": "¿En qué año cayó Constantinopla ante los otomanos?",
+        "opciones": ["1453", "1492", "1215", "1517"],
+        "correcta": 0
+    },
+    {
+        "tema": "historia",
+        "dificultad": "dificil",
+        "pregunta": "¿En qué año se firmó el Tratado de Guadalupe Hidalgo?",
+        "opciones": ["1848", "1836", "1853", "1862"],
+        "correcta": 0
+    },
+    {
+        "tema": "historia",
+        "dificultad": "dificil",
+        "pregunta": "¿Quién impulsó el Plan de Ayala en 1911?",
+        "opciones": [
+            "Emiliano Zapata",
+            "Francisco Villa",
+            "Venustiano Carranza",
+            "Francisco I. Madero"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "historia",
+        "dificultad": "dificil",
+        "pregunta": "¿En qué año se reconoció el voto femenino en elecciones federales en México?",
+        "opciones": ["1953", "1947", "1917", "1968"],
+        "correcta": 0
+    },
+    {
+        "tema": "historia",
+        "dificultad": "dificil",
+        "pregunta": "¿Quién firmó por España los Tratados de Córdoba de 1821?",
+        "opciones": [
+            "Juan O'Donojú",
+            "Félix María Calleja",
+            "Juan Ruiz de Apodaca",
+            "Francisco Javier Venegas"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "historia",
+        "dificultad": "dificil",
+        "pregunta": "¿En qué año suele situarse la caída del Imperio romano de Occidente?",
+        "opciones": ["476", "410", "1453", "800"],
+        "correcta": 0
+    },
+    {
+        "tema": "historia",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué paz puso fin a la Guerra de los Treinta Años?",
+        "opciones": [
+            "Paz de Westfalia",
+            "Paz de Utrecht",
+            "Tratado de Versalles",
+            "Tratado de Tordesillas"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "historia",
+        "dificultad": "dificil",
+        "pregunta": "¿Quién fue el primer emperador de la China unificada?",
+        "opciones": ["Qin Shi Huang", "Kublai Kan", "Han Wudi", "Sun Yat-sen"],
+        "correcta": 0
+    },
+    {
+        "tema": "musica",
+        "dificultad": "facil",
+        "pregunta": "¿Cuántas cuerdas tiene normalmente una guitarra clásica?",
+        "opciones": ["6", "4", "5", "7"],
+        "correcta": 0
+    },
+    {
+        "tema": "musica",
+        "dificultad": "facil",
+        "pregunta": "¿A quién se le conoce como el Rey del Pop?",
+        "opciones": [
+            "Michael Jackson",
+            "Elvis Presley",
+            "Prince",
+            "Freddie Mercury"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "musica",
+        "dificultad": "facil",
+        "pregunta": "¿Qué instrumento tiene teclas blancas y negras?",
+        "opciones": ["Piano", "Violín", "Flauta", "Arpa"],
+        "correcta": 0
+    },
+    {
+        "tema": "musica",
+        "dificultad": "facil",
+        "pregunta": "¿De qué país eran The Beatles?",
+        "opciones": ["Inglaterra", "Estados Unidos", "Irlanda", "Australia"],
+        "correcta": 0
+    },
+    {
+        "tema": "musica",
+        "dificultad": "facil",
+        "pregunta": "¿Qué cantante mexicano era conocido como el Divo de Juárez?",
+        "opciones": [
+            "Juan Gabriel",
+            "José José",
+            "Vicente Fernández",
+            "Luis Miguel"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "musica",
+        "dificultad": "media",
+        "pregunta": "¿Quién fue el vocalista principal de Queen?",
+        "opciones": [
+            "Freddie Mercury",
+            "Brian May",
+            "David Bowie",
+            "Roger Taylor"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "musica",
+        "dificultad": "media",
+        "pregunta": "¿Cuántas líneas tiene un pentagrama?",
+        "opciones": ["5", "4", "6", "7"],
+        "correcta": 0
+    },
+    {
+        "tema": "musica",
+        "dificultad": "media",
+        "pregunta": "¿De qué país es la cantante Shakira?",
+        "opciones": ["Colombia", "Venezuela", "México", "Puerto Rico"],
+        "correcta": 0
+    },
+    {
+        "tema": "musica",
+        "dificultad": "media",
+        "pregunta": "¿Qué compositor siguió creando música estando sordo?",
+        "opciones": ["Beethoven", "Mozart", "Bach", "Chopin"],
+        "correcta": 0
+    },
+    {
+        "tema": "musica",
+        "dificultad": "media",
+        "pregunta": "¿A qué familia de instrumentos pertenece el saxofón?",
+        "opciones": ["Viento madera", "Metales", "Cuerdas", "Percusión"],
+        "correcta": 0
+    },
+    {
+        "tema": "musica",
+        "dificultad": "dificil",
+        "pregunta": "¿Quién compuso Las cuatro estaciones?",
+        "opciones": ["Vivaldi", "Bach", "Haydn", "Händel"],
+        "correcta": 0
+    },
+    {
+        "tema": "musica",
+        "dificultad": "dificil",
+        "pregunta": "¿Quién compuso el ballet El lago de los cisnes?",
+        "opciones": ["Chaikovski", "Stravinski", "Prokófiev", "Ravel"],
+        "correcta": 0
+    },
+    {
+        "tema": "musica",
+        "dificultad": "dificil",
+        "pregunta": "¿Cuántas teclas tiene un piano estándar?",
+        "opciones": ["88", "76", "66", "92"],
+        "correcta": 0
+    },
+    {
+        "tema": "musica",
+        "dificultad": "dificil",
+        "pregunta": "¿Quién compuso la música del Himno Nacional Mexicano?",
+        "opciones": [
+            "Jaime Nunó",
+            "Francisco González Bocanegra",
+            "Juventino Rosas",
+            "Agustín Lara"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "musica",
+        "dificultad": "dificil",
+        "pregunta": "¿Quién compuso el vals Sobre las olas?",
+        "opciones": [
+            "Juventino Rosas",
+            "Manuel M. Ponce",
+            "Johann Strauss",
+            "Agustín Lara"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "naturaleza y animales",
+        "dificultad": "facil",
+        "pregunta": "¿Cuál es el animal más grande del planeta?",
+        "opciones": [
+            "Ballena azul",
+            "Elefante africano",
+            "Jirafa",
+            "Tiburón ballena"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "naturaleza y animales",
+        "dificultad": "facil",
+        "pregunta": "¿Qué animal es conocido como el rey de la selva?",
+        "opciones": ["León", "Tigre", "Gorila", "Jaguar"],
+        "correcta": 0
+    },
+    {
+        "tema": "naturaleza y animales",
+        "dificultad": "facil",
+        "pregunta": "¿Cuántas patas tiene una araña?",
+        "opciones": ["8", "6", "10", "12"],
+        "correcta": 0
+    },
+    {
+        "tema": "naturaleza y animales",
+        "dificultad": "facil",
+        "pregunta": "¿Qué insecto produce miel?",
+        "opciones": ["Abeja", "Avispa", "Hormiga", "Mosca"],
+        "correcta": 0
+    },
+    {
+        "tema": "naturaleza y animales",
+        "dificultad": "facil",
+        "pregunta": "¿Qué ave no vuela y vive en la Antártida?",
+        "opciones": ["Pingüino", "Gaviota", "Albatros", "Pelícano"],
+        "correcta": 0
+    },
+    {
+        "tema": "naturaleza y animales",
+        "dificultad": "media",
+        "pregunta": "¿Cuál es el animal terrestre más rápido?",
+        "opciones": ["Guepardo", "León", "Antílope", "Caballo"],
+        "correcta": 0
+    },
+    {
+        "tema": "naturaleza y animales",
+        "dificultad": "media",
+        "pregunta": "¿Cuál es el único mamífero capaz de volar de verdad?",
+        "opciones": ["Murciélago", "Ardilla voladora", "Colugo", "Pez volador"],
+        "correcta": 0
+    },
+    {
+        "tema": "naturaleza y animales",
+        "dificultad": "media",
+        "pregunta": "¿Cuántos corazones tiene un pulpo?",
+        "opciones": ["3", "1", "2", "4"],
+        "correcta": 0
+    },
+    {
+        "tema": "naturaleza y animales",
+        "dificultad": "media",
+        "pregunta": "¿Qué anfibio mexicano puede regenerar sus extremidades?",
+        "opciones": ["Ajolote", "Rana toro", "Sapo común", "Iguana"],
+        "correcta": 0
+    },
+    {
+        "tema": "naturaleza y animales",
+        "dificultad": "media",
+        "pregunta": "¿Cómo se llama el proceso con que las plantas producen su alimento?",
+        "opciones": [
+            "Fotosíntesis",
+            "Respiración",
+            "Fermentación",
+            "Digestión"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "naturaleza y animales",
+        "dificultad": "dificil",
+        "pregunta": "¿Cuál de estos mamíferos pone huevos?",
+        "opciones": ["Ornitorrinco", "Koala", "Delfín", "Armadillo"],
+        "correcta": 0
+    },
+    {
+        "tema": "naturaleza y animales",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué pequeña marsopa en peligro vive en el Golfo de California?",
+        "opciones": ["Vaquita marina", "Manatí", "Nutria marina", "Beluga"],
+        "correcta": 0
+    },
+    {
+        "tema": "naturaleza y animales",
+        "dificultad": "dificil",
+        "pregunta": "¿Cuál es el ave más grande del mundo?",
+        "opciones": ["Avestruz", "Emú", "Cóndor andino", "Casuario"],
+        "correcta": 0
+    },
+    {
+        "tema": "naturaleza y animales",
+        "dificultad": "dificil",
+        "pregunta": "¿Cuántas vértebras tiene normalmente el cuello de una jirafa?",
+        "opciones": ["7", "12", "20", "33"],
+        "correcta": 0
+    },
+    {
+        "tema": "naturaleza y animales",
+        "dificultad": "dificil",
+        "pregunta": "¿Cómo se llama el estudio de las aves?",
+        "opciones": [
+            "Ornitología",
+            "Entomología",
+            "Herpetología",
+            "Ictiología"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "peliculas",
+        "dificultad": "facil",
+        "pregunta": "¿Cómo se llama el vaquero de Toy Story?",
+        "opciones": ["Woody", "Buzz", "Rex", "Andy"],
+        "correcta": 0
+    },
+    {
+        "tema": "peliculas",
+        "dificultad": "facil",
+        "pregunta": "¿Cómo se llama el león protagonista de El Rey León?",
+        "opciones": ["Simba", "Mufasa", "Scar", "Nala"],
+        "correcta": 0
+    },
+    {
+        "tema": "peliculas",
+        "dificultad": "facil",
+        "pregunta": "¿Qué tipo de animal es Dory en Buscando a Nemo?",
+        "opciones": ["Un pez", "Una tortuga", "Un pulpo", "Un delfín"],
+        "correcta": 0
+    },
+    {
+        "tema": "peliculas",
+        "dificultad": "facil",
+        "pregunta": "¿Cómo se llama el ogro verde protagonista de una famosa saga animada?",
+        "opciones": ["Shrek", "Fiona", "Sully", "Grinch"],
+        "correcta": 0
+    },
+    {
+        "tema": "peliculas",
+        "dificultad": "facil",
+        "pregunta": "¿Qué joven mago tiene una cicatriz en forma de rayo?",
+        "opciones": ["Harry Potter", "Ron Weasley", "Merlín", "Frodo"],
+        "correcta": 0
+    },
+    {
+        "tema": "peliculas",
+        "dificultad": "facil",
+        "pregunta": "¿En qué película de Pixar el protagonista Miguel viaja al mundo de los muertos?",
+        "opciones": ["Coco", "Up", "Soul", "Luca"],
+        "correcta": 0
+    },
+    {
+        "tema": "peliculas",
+        "dificultad": "facil",
+        "pregunta": "¿Cómo se llama la princesa de Frozen que tiene poderes de hielo?",
+        "opciones": ["Elsa", "Anna", "Rapunzel", "Mérida"],
+        "correcta": 0
+    },
+    {
+        "tema": "peliculas",
+        "dificultad": "media",
+        "pregunta": "¿Quién dirigió Titanic?",
+        "opciones": [
+            "James Cameron",
+            "Steven Spielberg",
+            "Ridley Scott",
+            "Peter Jackson"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "peliculas",
+        "dificultad": "media",
+        "pregunta": "¿Quién interpretó a Jack Dawson en Titanic?",
+        "opciones": [
+            "Leonardo DiCaprio",
+            "Brad Pitt",
+            "Johnny Depp",
+            "Tom Cruise"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "peliculas",
+        "dificultad": "media",
+        "pregunta": "¿Quién dirigió Jurassic Park?",
+        "opciones": [
+            "Steven Spielberg",
+            "George Lucas",
+            "James Cameron",
+            "Tim Burton"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "peliculas",
+        "dificultad": "media",
+        "pregunta": "¿Qué actor protagonizó Forrest Gump?",
+        "opciones": [
+            "Tom Hanks",
+            "Robin Williams",
+            "Kevin Costner",
+            "Jim Carrey"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "peliculas",
+        "dificultad": "media",
+        "pregunta": "¿Cómo se llama el reino ficticio de Pantera Negra?",
+        "opciones": ["Wakanda", "Asgard", "Genovia", "Zamunda"],
+        "correcta": 0
+    },
+    {
+        "tema": "peliculas",
+        "dificultad": "media",
+        "pregunta": "En Matrix, ¿de qué color es la píldora que toma Neo?",
+        "opciones": ["Roja", "Azul", "Verde", "Amarilla"],
+        "correcta": 0
+    },
+    {
+        "tema": "peliculas",
+        "dificultad": "media",
+        "pregunta": "¿Quién dirigió El laberinto del fauno?",
+        "opciones": [
+            "Guillermo del Toro",
+            "Alfonso Cuarón",
+            "Alejandro G. Iñárritu",
+            "Pedro Almodóvar"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "peliculas",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué película ganó el primer Óscar a mejor película?",
+        "opciones": ["Alas", "Amanecer", "El cantante de jazz", "Metrópolis"],
+        "correcta": 0
+    },
+    {
+        "tema": "peliculas",
+        "dificultad": "dificil",
+        "pregunta": "¿Quién dirigió Psicosis (1960)?",
+        "opciones": [
+            "Alfred Hitchcock",
+            "Stanley Kubrick",
+            "Orson Welles",
+            "Billy Wilder"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "peliculas",
+        "dificultad": "dificil",
+        "pregunta": "¿En qué año se estrenó la primera película de Star Wars?",
+        "opciones": ["1977", "1975", "1980", "1983"],
+        "correcta": 0
+    },
+    {
+        "tema": "peliculas",
+        "dificultad": "dificil",
+        "pregunta": "¿Cómo se llama el trineo de la infancia del protagonista de El ciudadano Kane?",
+        "opciones": ["Rosebud", "Snowflake", "Xanadu", "Rosemary"],
+        "correcta": 0
+    },
+    {
+        "tema": "peliculas",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué director ganó el Óscar por Roma (2018)?",
+        "opciones": [
+            "Alfonso Cuarón",
+            "Guillermo del Toro",
+            "Alejandro G. Iñárritu",
+            "Carlos Reygadas"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "peliculas",
+        "dificultad": "dificil",
+        "pregunta": "¿Quién compuso la música de Tiburón y Star Wars?",
+        "opciones": [
+            "John Williams",
+            "Hans Zimmer",
+            "Ennio Morricone",
+            "Danny Elfman"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "series y television",
+        "dificultad": "facil",
+        "pregunta": "¿Cómo se llama el hijo mayor de Homero Simpson?",
+        "opciones": ["Bart", "Lisa", "Maggie", "Milhouse"],
+        "correcta": 0
+    },
+    {
+        "tema": "series y television",
+        "dificultad": "facil",
+        "pregunta": "¿Quién vive en una piña debajo del mar?",
+        "opciones": ["Bob Esponja", "Patricio", "Calamardo", "Don Cangrejo"],
+        "correcta": 0
+    },
+    {
+        "tema": "series y television",
+        "dificultad": "facil",
+        "pregunta": "¿Qué personaje de Chespirito vive en un barril, según la vecindad?",
+        "opciones": ["El Chavo", "Quico", "Don Ramón", "La Chilindrina"],
+        "correcta": 0
+    },
+    {
+        "tema": "series y television",
+        "dificultad": "facil",
+        "pregunta": "¿De qué color es Barney el dinosaurio?",
+        "opciones": ["Morado", "Verde", "Azul", "Rojo"],
+        "correcta": 0
+    },
+    {
+        "tema": "series y television",
+        "dificultad": "facil",
+        "pregunta": "¿Cómo se llama el gato que persigue al ratón Jerry?",
+        "opciones": ["Tom", "Félix", "Silvestre", "Garfield"],
+        "correcta": 0
+    },
+    {
+        "tema": "series y television",
+        "dificultad": "media",
+        "pregunta": "¿Cómo se llama el protagonista de Dragon Ball?",
+        "opciones": ["Goku", "Vegeta", "Gohan", "Krilin"],
+        "correcta": 0
+    },
+    {
+        "tema": "series y television",
+        "dificultad": "media",
+        "pregunta": "¿En qué ciudad se desarrolla la serie Friends?",
+        "opciones": ["Nueva York", "Los Ángeles", "Chicago", "Boston"],
+        "correcta": 0
+    },
+    {
+        "tema": "series y television",
+        "dificultad": "media",
+        "pregunta": "¿Quién creó El Chavo del 8?",
+        "opciones": [
+            "Roberto Gómez Bolaños",
+            "Ramón Valdés",
+            "Carlos Villagrán",
+            "Eugenio Derbez"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "series y television",
+        "dificultad": "media",
+        "pregunta": "¿Cómo se llama el profesor de química de Breaking Bad?",
+        "opciones": [
+            "Walter White",
+            "Jesse Pinkman",
+            "Saul Goodman",
+            "Hank Schrader"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "series y television",
+        "dificultad": "media",
+        "pregunta": "¿En qué pueblo ficticio ocurre Stranger Things?",
+        "opciones": ["Hawkins", "Riverdale", "Springfield", "Derry"],
+        "correcta": 0
+    },
+    {
+        "tema": "series y television",
+        "dificultad": "dificil",
+        "pregunta": "¿Quién creó Los Simpson?",
+        "opciones": [
+            "Matt Groening",
+            "Seth MacFarlane",
+            "Trey Parker",
+            "Mike Judge"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "series y television",
+        "dificultad": "dificil",
+        "pregunta": "¿En qué año se estrenó Friends?",
+        "opciones": ["1994", "1989", "1999", "2001"],
+        "correcta": 0
+    },
+    {
+        "tema": "series y television",
+        "dificultad": "dificil",
+        "pregunta": "¿Cómo se llama el continente principal de Game of Thrones?",
+        "opciones": ["Poniente", "Tierra Media", "Narnia", "Essos"],
+        "correcta": 0
+    },
+    {
+        "tema": "series y television",
+        "dificultad": "dificil",
+        "pregunta": "¿Cuántas temporadas tiene Breaking Bad?",
+        "opciones": ["5", "4", "6", "7"],
+        "correcta": 0
+    },
+    {
+        "tema": "series y television",
+        "dificultad": "dificil",
+        "pregunta": "¿Cómo se llama la empresa de papel en The Office (EE. UU.)?",
+        "opciones": [
+            "Dunder Mifflin",
+            "Wernham Hogg",
+            "Initech",
+            "Vance Refrigeration"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "tecnologia",
+        "dificultad": "facil",
+        "pregunta": "¿Qué empresa fabrica el iPhone?",
+        "opciones": ["Apple", "Samsung", "Google", "Nokia"],
+        "correcta": 0
+    },
+    {
+        "tema": "tecnologia",
+        "dificultad": "facil",
+        "pregunta": "¿Qué dispositivo se usa para escribir letras en una computadora?",
+        "opciones": ["Teclado", "Ratón", "Monitor", "Bocina"],
+        "correcta": 0
+    },
+    {
+        "tema": "tecnologia",
+        "dificultad": "facil",
+        "pregunta": "¿Qué significa la red Wi-Fi para un celular?",
+        "opciones": [
+            "Conexión inalámbrica",
+            "Carga de batería",
+            "Cámara frontal",
+            "Memoria extra"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "tecnologia",
+        "dificultad": "facil",
+        "pregunta": "¿Qué empresa desarrolla Windows?",
+        "opciones": ["Microsoft", "Apple", "IBM", "Intel"],
+        "correcta": 0
+    },
+    {
+        "tema": "tecnologia",
+        "dificultad": "facil",
+        "pregunta": "¿Qué plataforma de videos pertenece a Google?",
+        "opciones": ["YouTube", "TikTok", "Twitch", "Vimeo"],
+        "correcta": 0
+    },
+    {
+        "tema": "tecnologia",
+        "dificultad": "media",
+        "pregunta": "¿Qué significan las siglas CPU?",
+        "opciones": [
+            "Unidad central de procesamiento",
+            "Control principal de usuario",
+            "Centro de programas útiles",
+            "Unidad de potencia constante"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "tecnologia",
+        "dificultad": "media",
+        "pregunta": "¿Quién cofundó Microsoft junto a Paul Allen?",
+        "opciones": ["Bill Gates", "Steve Jobs", "Steve Wozniak", "Larry Page"],
+        "correcta": 0
+    },
+    {
+        "tema": "tecnologia",
+        "dificultad": "media",
+        "pregunta": "¿Qué lenguaje se usa para dar estilos a una página web?",
+        "opciones": ["CSS", "HTML", "SQL", "XML"],
+        "correcta": 0
+    },
+    {
+        "tema": "tecnologia",
+        "dificultad": "media",
+        "pregunta": "¿Cuántos bits tiene un byte?",
+        "opciones": ["8", "4", "16", "10"],
+        "correcta": 0
+    },
+    {
+        "tema": "tecnologia",
+        "dificultad": "media",
+        "pregunta": "¿A quién se atribuye el teléfono patentado en 1876?",
+        "opciones": [
+            "Alexander Graham Bell",
+            "Thomas Edison",
+            "Nikola Tesla",
+            "Guglielmo Marconi"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "tecnologia",
+        "dificultad": "dificil",
+        "pregunta": "¿Quién inventó la World Wide Web?",
+        "opciones": [
+            "Tim Berners-Lee",
+            "Vint Cerf",
+            "Alan Turing",
+            "Linus Torvalds"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "tecnologia",
+        "dificultad": "dificil",
+        "pregunta": "¿Quién creó el núcleo Linux?",
+        "opciones": [
+            "Linus Torvalds",
+            "Richard Stallman",
+            "Dennis Ritchie",
+            "Ken Thompson"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "tecnologia",
+        "dificultad": "dificil",
+        "pregunta": "¿Quién diseñó la máquina analítica en el siglo XIX?",
+        "opciones": [
+            "Charles Babbage",
+            "Ada Lovelace",
+            "Alan Turing",
+            "Blaise Pascal"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "tecnologia",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué inventor mexicano patentó un sistema de televisión a color?",
+        "opciones": [
+            "Guillermo González Camarena",
+            "Manuel Mondragón",
+            "Luis Miramontes",
+            "Mario Molina"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "tecnologia",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué número decimal representa el binario 1010?",
+        "opciones": ["10", "8", "12", "5"],
+        "correcta": 0
+    },
+    {
+        "tema": "videojuegos",
+        "dificultad": "facil",
+        "pregunta": "¿Cómo se llama el hermano de Mario?",
+        "opciones": ["Luigi", "Wario", "Toad", "Yoshi"],
+        "correcta": 0
+    },
+    {
+        "tema": "videojuegos",
+        "dificultad": "facil",
+        "pregunta": "¿De qué color es el erizo Sonic?",
+        "opciones": ["Azul", "Rojo", "Verde", "Amarillo"],
+        "correcta": 0
+    },
+    {
+        "tema": "videojuegos",
+        "dificultad": "facil",
+        "pregunta": "¿En qué juego se construye con bloques y aparecen creepers?",
+        "opciones": ["Minecraft", "Roblox", "Terraria", "Fortnite"],
+        "correcta": 0
+    },
+    {
+        "tema": "videojuegos",
+        "dificultad": "facil",
+        "pregunta": "¿Qué empresa creó la consola PlayStation?",
+        "opciones": ["Sony", "Nintendo", "Sega", "Microsoft"],
+        "correcta": 0
+    },
+    {
+        "tema": "videojuegos",
+        "dificultad": "facil",
+        "pregunta": "¿Qué personaje amarillo come puntos en un laberinto?",
+        "opciones": ["Pac-Man", "Kirby", "Pikachu", "Bomberman"],
+        "correcta": 0
+    },
+    {
+        "tema": "videojuegos",
+        "dificultad": "media",
+        "pregunta": "¿Cómo se llama el héroe de The Legend of Zelda?",
+        "opciones": ["Link", "Zelda", "Ganon", "Epona"],
+        "correcta": 0
+    },
+    {
+        "tema": "videojuegos",
+        "dificultad": "media",
+        "pregunta": "¿Qué empresa creó la consola Xbox?",
+        "opciones": ["Microsoft", "Sony", "Sega", "Atari"],
+        "correcta": 0
+    },
+    {
+        "tema": "videojuegos",
+        "dificultad": "media",
+        "pregunta": "¿Cuál es el número de Pikachu en la Pokédex nacional?",
+        "opciones": ["25", "1", "7", "151"],
+        "correcta": 0
+    },
+    {
+        "tema": "videojuegos",
+        "dificultad": "media",
+        "pregunta": "¿En qué juego se acomodan piezas que caen para formar líneas?",
+        "opciones": ["Tetris", "Pong", "Snake", "Arkanoid"],
+        "correcta": 0
+    },
+    {
+        "tema": "videojuegos",
+        "dificultad": "media",
+        "pregunta": "¿Quién es la princesa del Reino Champiñón?",
+        "opciones": ["Peach", "Daisy", "Rosalina", "Zelda"],
+        "correcta": 0
+    },
+    {
+        "tema": "videojuegos",
+        "dificultad": "dificil",
+        "pregunta": "¿Quién creó a Mario?",
+        "opciones": [
+            "Shigeru Miyamoto",
+            "Hideo Kojima",
+            "Satoshi Tajiri",
+            "Yuji Naka"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "videojuegos",
+        "dificultad": "dificil",
+        "pregunta": "¿Quién creó Tetris?",
+        "opciones": [
+            "Alexey Pajitnov",
+            "Markus Persson",
+            "Toru Iwatani",
+            "Nolan Bushnell"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "videojuegos",
+        "dificultad": "dificil",
+        "pregunta": "¿En qué año salió Pac-Man en Japón?",
+        "opciones": ["1980", "1975", "1985", "1990"],
+        "correcta": 0
+    },
+    {
+        "tema": "videojuegos",
+        "dificultad": "dificil",
+        "pregunta": "¿Cómo se llama el protagonista de la saga Halo?",
+        "opciones": ["Jefe Maestro", "Marcus Fenix", "Kratos", "Samus"],
+        "correcta": 0
+    },
+    {
+        "tema": "videojuegos",
+        "dificultad": "dificil",
+        "pregunta": "¿Cuál fue la primera consola doméstica de videojuegos comercial?",
+        "opciones": ["Magnavox Odyssey", "Atari 2600", "NES", "ColecoVision"],
+        "correcta": 0
     }
 ]
