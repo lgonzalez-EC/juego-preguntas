@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>¿Quién quiere ser millonario?</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <main>
+            <section id="inicio">
+                <h1>¿Quién no quiere ser pobre?</h1>
+                <button id="jugar" disabled>Jugar</button>
+            </section>
+
+            <section id="juego" hidden>
+                <div>
+                    <div class="barra">
+                        <button id="mitad">50:50</button>
+                        <button id="publico">Público</button>
+                        <button id="amigo">Llamar amigo</button>
+                        <button id="retirar">Retirarme</button>
+                    </div>
+                    <p id="info"></p>
+                    <h2 id="pregunta"></h2>
+                    <div id="opciones"></div>
+                    <p id="ayuda" aria-live="polite"></p>
+                </div>
+                <ol id="escalera" reversed></ol>
+            </section>
+
+            <section id="fin" hidden>
+                <h2 id="mensaje"></h2>
+                <button id="otra">Jugar otra vez</button>
+            </section>
+        </main>
+
+        <!-- Base del json
+		{
+			"tema": "",
+			"dificultad": "",
+			"pregunta": "",
+			"opciones": ["", "", "", ""],
+			"correcta": 0
+		} -->
+
+        <script src="script.js"></script>
+    </body>
+</html>

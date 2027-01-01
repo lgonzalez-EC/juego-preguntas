@@ -1,0 +1,103 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 16px;
+    background: radial-gradient(circle at 50% 20%, #2a2380, #080626 70%);
+    color: #fff;
+    font-family: "Trebuchet MS", sans-serif;
+}
+main {
+    width: min(900px, 100%);
+    text-align: center;
+}
+[hidden] {
+    display: none !important;
+}
+button,
+select {
+    font: inherit;
+    color: #fff;
+    background: #151052;
+    border: 2px solid #8f88e8;
+    border-radius: 30px;
+    padding: 12px 20px;
+    cursor: pointer;
+}
+button:hover:enabled {
+    border-color: #ffc43d;
+}
+button:disabled {
+    opacity: 0.35;
+    cursor: default;
+}
+#juego {
+    display: grid;
+    grid-template-columns: 1fr 170px;
+    gap: 24px;
+}
+.barra {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: center;
+}
+#pregunta {
+    border: 2px solid #ffc43d;
+    border-radius: 40px;
+    padding: 24px;
+    background: #0d0a3a;
+}
+#opciones {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+#opciones button.marcada {
+    border-color: #ffc43d;
+    background: #4a3a8f;
+}
+#opciones button.elegida {
+    background: #b86e00;
+    opacity: 1;
+}
+#opciones button.bien {
+    background: #17803d;
+    opacity: 1;
+}
+#opciones button.mal {
+    background: #b3261e;
+    opacity: 1;
+}
+#escalera {
+    margin: 0;
+    text-align: left;
+    line-height: 1.8;
+}
+#escalera .actual {
+    background: #ffc43d;
+    color: #080626;
+    font-weight: bold;
+}
+#escalera .seguro {
+    color: #ffc43d;
+}
+#escalera .actual.seguro {
+    color: #080626;
+}
+@media (max-width: 650px) {
+    #juego,
+    #opciones {
+        grid-template-columns: 1fr;
+    }
+    #escalera {
+        display: none;
+    }
+}
+#inicio button {
+    padding: 14px 48px;
+}
