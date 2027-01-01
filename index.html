@@ -3,7 +3,12 @@
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <title>¿Quién quiere ser millonario?</title>
+        <title>¿Quién no quiere ser pobre?</title>
+
+        <link
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+            rel="stylesheet" />
+
         <link rel="stylesheet" href="style.css" />
     </head>
     <body>
@@ -16,10 +21,14 @@
             <section id="juego" hidden>
                 <div>
                     <div class="barra">
-                        <button id="mitad">50:50</button>
-                        <button id="publico">Público</button>
-                        <button id="amigo">Llamar amigo</button>
-                        <button id="retirar">Retirarme</button>
+                        <button id="mitad" title="50 50">50:50</button>
+                        <button id="publico" title="Ayuda del publico">
+                            <i class="fa-solid fa-people-group"></i>
+                        </button>
+                        <button id="amigo" title="Ayuda del amigo">
+                            <i class="fa-solid fa-handshake-angle"></i></i>
+                        </button>
+                        <button id="retirar" title="Retirarme"><i class="fa-solid fa-right-from-bracket"></i></button>
                     </div>
                     <p id="info"></p>
                     <h2 id="pregunta"></h2>
@@ -43,6 +52,23 @@
 			"opciones": ["", "", "", ""],
 			"correcta": 0
 		} -->
+
+        <!-- Arte y literatura
+Ciencias
+Geografía
+Historia
+Entretenimiento
+Star Wars
+Harry Potter
+Disney
+Superhéroes
+Manga
+Series de televisión
+Deportes
+Fútbol
+Idiomas
+Estilo de vida
+Gastronomía mundial -->
 
         <script src="script.js"></script>
     </body>

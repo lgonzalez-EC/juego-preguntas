@@ -31,12 +31,33 @@ function pantalla(id) {
     ["inicio", "juego", "fin"].forEach((s) => ($(s).hidden = s !== id));
 }
 
+// Historial: preguntas vistas en las últimas 5 partidas (se guarda en el navegador)
+const CLAVE = "millonario-historial";
+let historial = [];
+try {
+    historial = JSON.parse(localStorage.getItem(CLAVE)) || [];
+} catch {}
+const guardar = () => {
+    try {
+        localStorage.setItem(CLAVE, JSON.stringify(historial));
+    } catch {}
+};
+// -1 si no ha salido; entre más alto, más reciente
+const ultimaVez = (p) =>
+    historial.reduce(
+        (u, partida, i) => (partida.includes(p.pregunta) ? i : u),
+        -1,
+    );
+
 function iniciar() {
     const lista = banco;
     // hasta 5 por dificultad, de fácil a difícil
     ronda = ["facil", "media", "dificil"].flatMap((d) =>
-        mezclar(lista.filter((p) => p.dificultad === d)).slice(0, 5),
+        mezclar(lista.filter((p) => p.dificultad === d))
+            .sort((a, b) => ultimaVez(a) - ultimaVez(b)) // primero las que no han salido
+            .slice(0, 5),
     );
+    historial = [...historial, []].slice(-5);
     nivel = 0;
     ["mitad", "publico", "amigo"].forEach((id) => ($(id).disabled = false));
     pantalla("juego");
@@ -45,6 +66,8 @@ function iniciar() {
 
 function mostrar() {
     const p = ronda[nivel];
+    historial[historial.length - 1].push(p.pregunta);
+    guardar();
     actual = mezclar(
         p.opciones.map((texto, i) => ({ texto, ok: i === p.correcta })),
     );

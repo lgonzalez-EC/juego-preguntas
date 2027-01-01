@@ -16,7 +16,7 @@
     {
         "tema": "ciencias",
         "dificultad": "media",
-        "pregunta": "¿Cuál es el símbolo químico del oro?",
+        "pregunta": "De la tabla periódica ¿Cuál es el símbolo químico del oro?",
         "opciones": ["Au", "Ag", "Or", "Go"],
         "correcta": 0
     },
@@ -37,7 +37,7 @@
     {
         "tema": "ciencias",
         "dificultad": "facil",
-        "pregunta": "¿Qué órgano bombea la sangre en el cuerpo humano?",
+        "pregunta": "Órgano que bombea sangre en el cuerpo humano.",
         "opciones": ["Corazón", "Pulmón", "Hígado", "Riñón"],
         "correcta": 0
     },
@@ -1350,7 +1350,7 @@
     {
         "tema": "musica",
         "dificultad": "media",
-        "pregunta": "¿Qué compositor siguió creando música estando sordo?",
+        "pregunta": "¿Qué compositor siguió creando música clásica estando sordo?",
         "opciones": ["Beethoven", "Mozart", "Bach", "Chopin"],
         "correcta": 0
     },
@@ -1850,7 +1850,7 @@
     {
         "tema": "videojuegos",
         "dificultad": "media",
-        "pregunta": "¿En qué juego se acomodan piezas que caen para formar líneas?",
+        "pregunta": "Juego ruso donde tienes que acomodar piezas que caen para formas líneas",
         "opciones": ["Tetris", "Pong", "Snake", "Arkanoid"],
         "correcta": 0
     },
@@ -1904,6 +1904,643 @@
         "dificultad": "dificil",
         "pregunta": "¿Cuál fue la primera consola doméstica de videojuegos comercial?",
         "opciones": ["Magnavox Odyssey", "Atari 2600", "NES", "ColecoVision"],
+        "correcta": 0
+    },
+    {
+        "tema": "futbol mexicano",
+        "dificultad": "facil",
+        "pregunta": "¿Con qué apodo se conoce a la selección mexicana de fútbol?",
+        "opciones": ["El Tri", "La Roja", "La Albiceleste", "La Canarinha"],
+        "correcta": 0
+    },
+    {
+        "tema": "futbol mexicano",
+        "dificultad": "facil",
+        "pregunta": "¿Qué club es conocido como las Chivas?",
+        "opciones": ["Guadalajara", "Atlas", "Necaxa", "Toluca"],
+        "correcta": 0
+    },
+    {
+        "tema": "futbol mexicano",
+        "dificultad": "facil",
+        "pregunta": "¿Qué famoso estadio se ubica en Santa Úrsula, Ciudad de México?",
+        "opciones": [
+            "Estadio Azteca",
+            "Estadio Jalisco",
+            "Estadio Cuauhtémoc",
+            "Estadio Corona"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "futbol mexicano",
+        "dificultad": "facil",
+        "pregunta": "¿Cuál es el apodo del Club América?",
+        "opciones": ["Las Águilas", "Los Rayos", "Los Gallos", "Los Tuzos"],
+        "correcta": 0
+    },
+    {
+        "tema": "futbol mexicano",
+        "dificultad": "facil",
+        "pregunta": "¿Qué equipo es conocido como La Máquina?",
+        "opciones": ["Cruz Azul", "Puebla", "Santos", "Mazatlán"],
+        "correcta": 0
+    },
+    {
+        "tema": "futbol mexicano",
+        "dificultad": "media",
+        "pregunta": "¿Qué futbolista es conocido como Chicharito?",
+        "opciones": [
+            "Javier Hernández",
+            "Carlos Vela",
+            "Andrés Guardado",
+            "Raúl Jiménez"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "futbol mexicano",
+        "dificultad": "media",
+        "pregunta": "¿Qué portero mexicano es apodado Memo?",
+        "opciones": [
+            "Guillermo Ochoa",
+            "Oswaldo Sánchez",
+            "Alfredo Talavera",
+            "Óscar Pérez"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "futbol mexicano",
+        "dificultad": "media",
+        "pregunta": "¿Qué equipo es conocido como La Fiera?",
+        "opciones": ["León", "Tijuana", "Querétaro", "Juárez"],
+        "correcta": 0
+    },
+    {
+        "tema": "futbol mexicano",
+        "dificultad": "media",
+        "pregunta": "¿Qué club representa a la UNAM?",
+        "opciones": ["Pumas", "Leones Negros", "Correcaminos", "Potros"],
+        "correcta": 0
+    },
+    {
+        "tema": "futbol mexicano",
+        "dificultad": "media",
+        "pregunta": "¿Qué equipos disputan el Clásico Regio?",
+        "opciones": [
+            "Tigres y Monterrey",
+            "América y Chivas",
+            "Atlas y Chivas",
+            "León e Irapuato"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "futbol mexicano",
+        "dificultad": "dificil",
+        "pregunta": "¿En qué año ganó México la Copa Confederaciones?",
+        "opciones": ["1999", "1997", "2003", "2005"],
+        "correcta": 0
+    },
+    {
+        "tema": "futbol mexicano",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué portero mexicano fue famoso por sus uniformes coloridos?",
+        "opciones": [
+            "Jorge Campos",
+            "Adolfo Ríos",
+            "Pablo Larios",
+            "Antonio Carbajal"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "futbol mexicano",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué ciudad es conocida como la cuna del fútbol mexicano?",
+        "opciones": ["Pachuca", "Ciudad de México", "Veracruz", "Torreón"],
+        "correcta": 0
+    },
+    {
+        "tema": "futbol mexicano",
+        "dificultad": "dificil",
+        "pregunta": "¿Cómo se llama el estadio de los Diablos Rojos del Toluca?",
+        "opciones": ["Nemesio Díez", "Victoria", "Alfonso Lastras", "Hidalgo"],
+        "correcta": 0
+    },
+    {
+        "tema": "futbol mexicano",
+        "dificultad": "dificil",
+        "pregunta": "Defensa mexicano conocido por el apodo de “el Káiser”.",
+        "opciones": [
+            "Rafael Márquez",
+            "Claudio Suárez",
+            "Carlos Salcido",
+            "Héctor Moreno"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "deportistas mexicanos",
+        "dificultad": "facil",
+        "pregunta": "¿Qué boxeador es conocido como Canelo?",
+        "opciones": [
+            "Saúl Álvarez",
+            "Juan Manuel Márquez",
+            "Érik Morales",
+            "Marco Antonio Barrera"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "deportistas mexicanos",
+        "dificultad": "facil",
+        "pregunta": "Piloto con más victorias en la historia del automovilismo mexicano de la historia",
+        "opciones": [
+            "Sergio Pérez",
+            "Esteban Gutiérrez",
+            "Pedro Rodríguez",
+            "Héctor Rebaque"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "deportistas mexicanos",
+        "dificultad": "facil",
+        "pregunta": "¿En qué deporte destacó Lorena Ochoa?",
+        "opciones": ["Golf", "Tenis", "Natación", "Ciclismo"],
+        "correcta": 0
+    },
+    {
+        "tema": "deportistas mexicanos",
+        "dificultad": "facil",
+        "pregunta": "¿Qué boxeador es apodado el César del Boxeo?",
+        "opciones": [
+            "Julio César Chávez",
+            "Salvador Sánchez",
+            "Rubén Olivares",
+            "Ricardo López"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "deportistas mexicanos",
+        "dificultad": "facil",
+        "pregunta": "¿Qué lanzador mexicano desató un fenómeno mediático con los Dodgers?",
+        "opciones": [
+            "Fernando Valenzuela",
+            "Teodoro Higuera",
+            "Julio Urías",
+            "Vinicio Castilla"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "deportistas mexicanos",
+        "dificultad": "media",
+        "pregunta": "¿Qué velocista fue campeona mundial de 400 metros en 2003?",
+        "opciones": [
+            "Ana Gabriela Guevara",
+            "Paola Morán",
+            "Madaí Pérez",
+            "Adriana Fernández"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "deportistas mexicanos",
+        "dificultad": "media",
+        "pregunta": "Primer pitcher mexicano en debutar en las ligas mayores de béisbol",
+        "opciones": [
+            "Jesse Flores",
+            "Fernando Valenzuela",
+            "Teodoro Higuera",
+            "Guillermo 'Memo' Luna"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "deportistas mexicanos",
+        "dificultad": "media",
+        "pregunta": "¿Quién fue la primera mexicana en ganar un oro olímpico en halterofilia?",
+        "opciones": [
+            "Soraya Jiménez",
+            "Damaris Aguirre",
+            "Luz Acosta",
+            "Aremi Fuentes"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "deportistas mexicanos",
+        "dificultad": "media",
+        "pregunta": "¿Quien ganó la primera medalla de oro en la disciplina de taekwondo en la historia del deporte mexicano?",
+        "opciones": [
+            "María del Rosario Espinoza",
+            "Iridia Salazar",
+            "Briseida Acosta",
+            "Daniela Souza"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "deportistas mexicanos",
+        "dificultad": "media",
+        "pregunta": "¿Qué gimnasta mexicana fue cuarta en salto en Tokio 2020?",
+        "opciones": [
+            "Alexa Moreno",
+            "Elsa García",
+            "Natalia Escalera",
+            "Ahtziri Sandoval"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "deportistas mexicanos",
+        "dificultad": "media",
+        "pregunta": "Único futbolista mexicano en conseguir el Pentapichichi",
+        "opciones": [
+            "Hugo Sánchez",
+            "Luis García",
+            "Carlos Hermosillo",
+            "Enrique Borja"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "deportistas mexicanos",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué clavadista ganó el oro en plataforma en Melbourne 1956?",
+        "opciones": [
+            "Joaquín Capilla",
+            "Carlos Girón",
+            "Jesús Mena",
+            "Fernando Platas"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "deportistas mexicanos",
+        "dificultad": "dificil",
+        "pregunta": "En la historia del deporte mexicano, ¿Quien gano la primera medalla olímpica de oro?",
+        "opciones": [
+            "Humberto Mariles",
+            "Rubén Uriza",
+            "Alberto Valdés",
+            "Joaquín Pérez de las Heras"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "deportistas mexicanos",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué nadador ganó oro en los 200 metros pecho en 1968?",
+        "opciones": [
+            "Felipe Muñoz",
+            "Guillermo Echevarría",
+            "Juan Alanís",
+            "Rafael Hernández"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "deportistas mexicanos",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué marchista ganó el oro en los 20 km de Montreal 1976?",
+        "opciones": [
+            "Daniel Bautista",
+            "Ernesto Canto",
+            "Raúl González",
+            "José Pedraza"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "deportistas mexicanos",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué tenista mexicano ganó el campeonato de Estados Unidos en 1963?",
+        "opciones": [
+            "Rafael Osuna",
+            "Raúl Ramírez",
+            "Antonio Palafox",
+            "Leonardo Lavalle"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "lucha libre mexicana",
+        "dificultad": "facil",
+        "pregunta": "Famoso luchador mexicano conocido como el Enmascarado de Plata",
+        "opciones": ["El Santo", "Mil Máscaras", "Tinieblas", "El Solitario"],
+        "correcta": 0
+    },
+    {
+        "tema": "lucha libre mexicana",
+        "dificultad": "facil",
+        "pregunta": "¿Qué luchador de máscara azul fue gran rival del Santo?",
+        "opciones": ["Blue Demon", "Atlantis", "Octagón", "Canek"],
+        "correcta": 0
+    },
+    {
+        "tema": "lucha libre mexicana",
+        "dificultad": "facil",
+        "pregunta": "¿Qué prenda usan muchos luchadores para ocultar su identidad?",
+        "opciones": ["Máscara", "Capa", "Rodillera", "Muñequera"],
+        "correcta": 0
+    },
+    {
+        "tema": "lucha libre mexicana",
+        "dificultad": "facil",
+        "pregunta": "¿Cómo se llama al bando de los luchadores que siguen las reglas?",
+        "opciones": ["Técnicos", "Réferis", "Seconds", "Retadores"],
+        "correcta": 0
+    },
+    {
+        "tema": "lucha libre mexicana",
+        "dificultad": "facil",
+        "pregunta": "¿Cómo se llama al bando de los luchadores tramposos?",
+        "opciones": ["Rudos", "Novatos", "Estelares", "Preliminaristas"],
+        "correcta": 0
+    },
+    {
+        "tema": "lucha libre mexicana",
+        "dificultad": "media",
+        "pregunta": "¿Qué recinto es conocido como la Catedral de la Lucha Libre?",
+        "opciones": [
+            "Arena México",
+            "Arena Coliseo",
+            "Toreo de Cuatro Caminos",
+            "Arena Naucalpan"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "lucha libre mexicana",
+        "dificultad": "media",
+        "pregunta": "¿Qué empresa de lucha libre fundó Antonio Peña en 1992?",
+        "opciones": ["AAA", "CMLL", "IWRG", "The Crash"],
+        "correcta": 0
+    },
+    {
+        "tema": "lucha libre mexicana",
+        "dificultad": "media",
+        "pregunta": "En una lucha de apuestas, ¿qué arriesga un luchador sin máscara?",
+        "opciones": [
+            "La cabellera",
+            "El nombre",
+            "El vestuario",
+            "El campeonato"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "lucha libre mexicana",
+        "dificultad": "media",
+        "pregunta": "¿Qué luchador exótico fue interpretado en cine por Gael García Bernal?",
+        "opciones": [
+            "Cassandro",
+            "Pimpinela Escarlata",
+            "May Flowers",
+            "Máximo"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "lucha libre mexicana",
+        "dificultad": "media",
+        "pregunta": "¿Cómo se llaman tradicionalmente las luchas de tres contra tres?",
+        "opciones": [
+            "Relevos australianos",
+            "Mano a mano",
+            "Relevos sencillos",
+            "Batalla campal"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "lucha libre mexicana",
+        "dificultad": "dificil",
+        "pregunta": "¿Quién es considerado el padre de la lucha libre mexicana?",
+        "opciones": [
+            "Salvador Lutteroth",
+            "Antonio Peña",
+            "El Santo",
+            "Benjamín Mora"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "lucha libre mexicana",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué luchador dio nombre a la llave huracarrana?",
+        "opciones": [
+            "Huracán Ramírez",
+            "Ray Mendoza",
+            "Gory Guerrero",
+            "Black Shadow"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "lucha libre mexicana",
+        "dificultad": "dificil",
+        "pregunta": "¿Cuál era el nombre real del Santo?",
+        "opciones": [
+            "Rodolfo Guzmán Huerta",
+            "Aaron Rodríguez",
+            "Daniel García Arteaga",
+            "Eduardo Bonada"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "lucha libre mexicana",
+        "dificultad": "dificil",
+        "pregunta": "¿En qué año se fundó la empresa que hoy es el CMLL?",
+        "opciones": ["1933", "1942", "1956", "1925"],
+        "correcta": 0
+    },
+    {
+        "tema": "lucha libre mexicana",
+        "dificultad": "dificil",
+        "pregunta": "¿Cuál era el nombre real de Blue Demon?",
+        "opciones": [
+            "Alejandro Muñoz Moreno",
+            "Roberto González Cruz",
+            "Pedro Aguayo Damián",
+            "Francisco Pantoja"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "artistas mexicanos",
+        "dificultad": "facil",
+        "pregunta": "¿Qué actor y cantante fue conocido como el Ídolo de Guamúchil?",
+        "opciones": [
+            "Pedro Infante",
+            "Jorge Negrete",
+            "Javier Solís",
+            "Antonio Aguilar"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "artistas mexicanos",
+        "dificultad": "facil",
+        "pregunta": "¿Con qué nombre artístico se conoció a Mario Moreno?",
+        "opciones": ["Cantinflas", "Tin Tan", "Clavillazo", "Resortes"],
+        "correcta": 0
+    },
+    {
+        "tema": "artistas mexicanos",
+        "dificultad": "facil",
+        "pregunta": "¿Qué muralista se casó con Frida Kahlo?",
+        "opciones": [
+            "Diego Rivera",
+            "Juan O'Gorman",
+            "Roberto Montenegro",
+            "Jean Charlot"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "artistas mexicanos",
+        "dificultad": "facil",
+        "pregunta": "¿Qué cantante es apodado El Sol de México?",
+        "opciones": [
+            "Luis Miguel",
+            "Cristian Castro",
+            "Emmanuel",
+            "Alejandro Fernández"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "artistas mexicanos",
+        "dificultad": "facil",
+        "pregunta": "¿Qué cantante fue conocido como el Charro de Huentitán?",
+        "opciones": [
+            "Vicente Fernández",
+            "Pepe Aguilar",
+            "Joan Sebastian",
+            "Miguel Aceves Mejía"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "artistas mexicanos",
+        "dificultad": "media",
+        "pregunta": "¿Qué cantante fue llamado El Príncipe de la Canción?",
+        "opciones": [
+            "José José",
+            "Marco Antonio Muñiz",
+            "Napoleón",
+            "José María Napoleón"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "artistas mexicanos",
+        "dificultad": "media",
+        "pregunta": "¿Qué actriz mexicana protagonizó la película Frida (2002)?",
+        "opciones": [
+            "Salma Hayek",
+            "Kate del Castillo",
+            "Ana de la Reguera",
+            "Eiza González"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "artistas mexicanos",
+        "dificultad": "media",
+        "pregunta": "¿Qué actriz del Cine de Oro era conocida como La Doña?",
+        "opciones": [
+            "María Félix",
+            "Dolores del Río",
+            "Silvia Pinal",
+            "Katy Jurado"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "artistas mexicanos",
+        "dificultad": "media",
+        "pregunta": "¿Qué cantante interpreta el tema Pelo suelto?",
+        "opciones": [
+            "Gloria Trevi",
+            "Alejandra Guzmán",
+            "Paulina Rubio",
+            "Yuri"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "artistas mexicanos",
+        "dificultad": "media",
+        "pregunta": "¿Quién protagonizó la telenovela María la del Barrio?",
+        "opciones": ["Thalía", "Lucero", "Verónica Castro", "Victoria Ruffo"],
+        "correcta": 0
+    },
+    {
+        "tema": "artistas mexicanos",
+        "dificultad": "dificil",
+        "pregunta": "¿Quién pintó El hombre de fuego en el Hospicio Cabañas?",
+        "opciones": [
+            "José Clemente Orozco",
+            "Gerardo Murillo",
+            "Jorge González Camarena",
+            "José Chávez Morado"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "artistas mexicanos",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué muralista creó las obras del Polyforum Cultural Siqueiros?",
+        "opciones": [
+            "David Alfaro Siqueiros",
+            "Pablo O'Higgins",
+            "Fermín Revueltas",
+            "Xavier Guerrero"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "artistas mexicanos",
+        "dificultad": "dificil",
+        "pregunta": "¿Quién compuso Bésame mucho?",
+        "opciones": [
+            "Consuelo Velázquez",
+            "María Grever",
+            "Chava Flores",
+            "Álvaro Carrillo"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "artistas mexicanos",
+        "dificultad": "dificil",
+        "pregunta": "¿Quién compuso Somos novios?",
+        "opciones": [
+            "Armando Manzanero",
+            "José Alfredo Jiménez",
+            "Roberto Cantoral",
+            "Luis Demetrio"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "artistas mexicanos",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué pintor oaxaqueño creó el óleo Tres personajes?",
+        "opciones": [
+            "Rufino Tamayo",
+            "Francisco Toledo",
+            "Rodolfo Morales",
+            "Francisco Gutiérrez"
+        ],
         "correcta": 0
     }
 ]
