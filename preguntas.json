@@ -28,6 +28,93 @@
         "correcta": 0
     },
     {
+        "tema": "ciencias",
+        "dificultad": "facil",
+        "pregunta": "¿Cuál es la fórmula química del agua?",
+        "opciones": ["H2O", "CO2", "O2", "NaCl"],
+        "correcta": 0
+    },
+    {
+        "tema": "ciencias",
+        "dificultad": "facil",
+        "pregunta": "¿Qué órgano bombea la sangre en el cuerpo humano?",
+        "opciones": ["Corazón", "Pulmón", "Hígado", "Riñón"],
+        "correcta": 0
+    },
+    {
+        "tema": "ciencias",
+        "dificultad": "facil",
+        "pregunta": "¿Qué gas necesitamos respirar para vivir?",
+        "opciones": ["Oxígeno", "Helio", "Hidrógeno", "Metano"],
+        "correcta": 0
+    },
+    {
+        "tema": "ciencias",
+        "dificultad": "media",
+        "pregunta": "¿Cuál es el planeta más cercano al Sol?",
+        "opciones": ["Mercurio", "Venus", "Tierra", "Marte"],
+        "correcta": 0
+    },
+    {
+        "tema": "ciencias",
+        "dificultad": "media",
+        "pregunta": "¿Qué parte de la célula contiene la mayor parte del ADN?",
+        "opciones": ["Núcleo", "Membrana", "Ribosoma", "Citoplasma"],
+        "correcta": 0
+    },
+    {
+        "tema": "ciencias",
+        "dificultad": "media",
+        "pregunta": "¿A cuántos grados Celsius hierve el agua al nivel del mar?",
+        "opciones": ["100", "90", "80", "120"],
+        "correcta": 0
+    },
+    {
+        "tema": "ciencias",
+        "dificultad": "media",
+        "pregunta": "¿Qué científico formuló las tres leyes del movimiento?",
+        "opciones": [
+            "Isaac Newton",
+            "Albert Einstein",
+            "Galileo Galilei",
+            "Nikola Tesla"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "ciencias",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué gas es el más abundante en la atmósfera terrestre?",
+        "opciones": ["Nitrógeno", "Oxígeno", "Argón", "Dióxido de carbono"],
+        "correcta": 0
+    },
+    {
+        "tema": "ciencias",
+        "dificultad": "dificil",
+        "pregunta": "¿Cuál es la unidad de resistencia eléctrica en el Sistema Internacional?",
+        "opciones": ["Ohmio", "Voltio", "Amperio", "Vatio"],
+        "correcta": 0
+    },
+    {
+        "tema": "ciencias",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué orgánulo es conocido como la central de energía de la célula?",
+        "opciones": ["Mitocondria", "Lisosoma", "Aparato de Golgi", "Vacuola"],
+        "correcta": 0
+    },
+    {
+        "tema": "ciencias",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué científica ganó premios Nobel en Física y en Química?",
+        "opciones": [
+            "Marie Curie",
+            "Rosalind Franklin",
+            "Lise Meitner",
+            "Dorothy Hodgkin"
+        ],
+        "correcta": 0
+    },
+    {
         "tema": "cultura general",
         "dificultad": "facil",
         "pregunta": "¿Cuál es la capital de México?",
@@ -60,6 +147,76 @@
         "dificultad": "dificil",
         "pregunta": "¿Cuál es la capital de Australia?",
         "opciones": ["Canberra", "Sídney", "Melbourne", "Perth"],
+        "correcta": 0
+    },
+    {
+        "tema": "cultura general",
+        "dificultad": "facil",
+        "pregunta": "¿Cuántos minutos tiene una hora?",
+        "opciones": ["60", "30", "100", "90"],
+        "correcta": 0
+    },
+    {
+        "tema": "cultura general",
+        "dificultad": "media",
+        "pregunta": "¿Cuántos lados tiene un hexágono?",
+        "opciones": ["6", "5", "7", "8"],
+        "correcta": 0
+    },
+    {
+        "tema": "cultura general",
+        "dificultad": "media",
+        "pregunta": "¿Qué número representa la letra romana L?",
+        "opciones": ["50", "100", "500", "10"],
+        "correcta": 0
+    },
+    {
+        "tema": "cultura general",
+        "dificultad": "media",
+        "pregunta": "¿Cuál es el idioma oficial de Brasil?",
+        "opciones": ["Portugués", "Español", "Francés", "Inglés"],
+        "correcta": 0
+    },
+    {
+        "tema": "cultura general",
+        "dificultad": "media",
+        "pregunta": "¿Cuántos años tiene un siglo?",
+        "opciones": ["100", "10", "50", "1000"],
+        "correcta": 0
+    },
+    {
+        "tema": "cultura general",
+        "dificultad": "media",
+        "pregunta": "¿Qué color resulta al mezclar pintura azul y amarilla?",
+        "opciones": ["Verde", "Naranja", "Morado", "Café"],
+        "correcta": 0
+    },
+    {
+        "tema": "cultura general",
+        "dificultad": "dificil",
+        "pregunta": "¿Cuál es la primera letra del alfabeto griego?",
+        "opciones": ["Alfa", "Beta", "Omega", "Delta"],
+        "correcta": 0
+    },
+    {
+        "tema": "cultura general",
+        "dificultad": "dificil",
+        "pregunta": "¿Cuántas casillas tiene un tablero de ajedrez?",
+        "opciones": ["64", "49", "81", "100"],
+        "correcta": 0
+    },
+    {
+        "tema": "cultura general",
+        "dificultad": "dificil",
+        "pregunta": "¿En qué ciudad está la sede principal de la ONU?",
+        "opciones": ["Nueva York", "Ginebra", "Washington", "Bruselas"],
+        "correcta": 0
+    },
+    {
+        "tema": "cultura general",
+        "dificultad": "dificil",
+        "pregunta": "¿Cuántos años comprende un lustro?",
+        "opciones": ["5", "10", "4", "15"],
         "correcta": 0
     },
     {
