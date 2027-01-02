@@ -658,7 +658,7 @@
     {
         "tema": "peliculas",
         "dificultad": "media",
-        "pregunta": "¿Quién dirigió Titanic?",
+        "pregunta": "¿Quién dirigió la película Titanic?",
         "opciones": [
             "James Cameron",
             "Steven Spielberg",
@@ -2075,7 +2075,7 @@
     {
         "tema": "deportistas mexicanos",
         "dificultad": "facil",
-        "pregunta": "¿Qué boxeador es apodado el César del Boxeo?",
+        "pregunta": "¿Qué boxeador es apodado el Gran Campeón Mexicano?",
         "opciones": [
             "Julio César Chávez",
             "Salvador Sánchez",
@@ -2135,7 +2135,7 @@
     {
         "tema": "deportistas mexicanos",
         "dificultad": "media",
-        "pregunta": "¿Quien ganó la primera medalla de oro en la disciplina de taekwondo en la historia del deporte mexicano?",
+        "pregunta": "¿Quien fue la primera mexicana en ganar medalla de oro en la disciplina de taekwondo?",
         "opciones": [
             "María del Rosario Espinoza",
             "Iridia Salazar",
@@ -2183,7 +2183,7 @@
     {
         "tema": "deportistas mexicanos",
         "dificultad": "dificil",
-        "pregunta": "En la historia del deporte mexicano, ¿Quien gano la primera medalla olímpica de oro?",
+        "pregunta": "En la historia del deporte mexicano, ¿Quién ganó la primera medalla de oro olímpica individual?",
         "opciones": [
             "Humberto Mariles",
             "Rubén Uriza",
@@ -2238,7 +2238,7 @@
     {
         "tema": "lucha libre mexicana",
         "dificultad": "facil",
-        "pregunta": "¿Qué luchador de máscara azul fue gran rival del Santo?",
+        "pregunta": "¿Quién fue el gran rival del Santo?",
         "opciones": ["Blue Demon", "Atlantis", "Octagón", "Canek"],
         "correcta": 0
     },
@@ -2333,11 +2333,11 @@
     {
         "tema": "lucha libre mexicana",
         "dificultad": "dificil",
-        "pregunta": "¿Qué luchador dio nombre a la llave huracarrana?",
+        "pregunta": "¿Qué luchador creó la llave conocida como 'la tapatía'?",
         "opciones": [
-            "Huracán Ramírez",
-            "Ray Mendoza",
+            "Rito Romero",
             "Gory Guerrero",
+            "Ray Mendoza",
             "Black Shadow"
         ],
         "correcta": 0
@@ -2436,7 +2436,7 @@
             "José José",
             "Marco Antonio Muñiz",
             "Napoleón",
-            "José María Napoleón"
+            "Emmanuel"
         ],
         "correcta": 0
     },
@@ -2498,7 +2498,7 @@
     {
         "tema": "artistas mexicanos",
         "dificultad": "dificil",
-        "pregunta": "¿Qué muralista creó las obras del Polyforum Cultural Siqueiros?",
+        "pregunta": "¿Quién pintó el mural La marcha de la humanidad?",
         "opciones": [
             "David Alfaro Siqueiros",
             "Pablo O'Higgins",
@@ -2540,6 +2540,3132 @@
             "Francisco Toledo",
             "Rodolfo Morales",
             "Francisco Gutiérrez"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "dichos y refranes",
+        "dificultad": "facil",
+        "pregunta": "Completa el refrán: «Camarón que se duerme...»",
+        "opciones": [
+            "se lo lleva la corriente",
+            "amanece en el coctel",
+            "pierde la marea",
+            "no vuelve a despertar"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "dichos y refranes",
+        "dificultad": "facil",
+        "pregunta": "Completa el refrán: «Más vale tarde que...»",
+        "opciones": ["nunca", "mal", "pronto", "temprano"],
+        "correcta": 0
+    },
+    {
+        "tema": "dichos y refranes",
+        "dificultad": "facil",
+        "pregunta": "Completa el refrán: «Perro que ladra...»",
+        "opciones": [
+            "no muerde",
+            "no duerme",
+            "avisa dos veces",
+            "cuida su casa"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "dichos y refranes",
+        "dificultad": "facil",
+        "pregunta": "Completa el refrán: «En boca cerrada no entran...»",
+        "opciones": ["moscas", "penas", "problemas", "mentiras"],
+        "correcta": 0
+    },
+    {
+        "tema": "dichos y refranes",
+        "dificultad": "facil",
+        "pregunta": "Completa el refrán: «Más vale pájaro en mano que...»",
+        "opciones": [
+            "ciento volando",
+            "dos en el nido",
+            "mil en el cielo",
+            "uno en la jaula"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "dichos y refranes",
+        "dificultad": "facil",
+        "pregunta": "Completa el refrán: «Ojos que no ven...»",
+        "opciones": [
+            "corazón que no siente",
+            "boca que no habla",
+            "pies que no tropiezan",
+            "mente que no olvida"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "dichos y refranes",
+        "dificultad": "facil",
+        "pregunta": "Completa el refrán: «Al que madruga...»",
+        "opciones": [
+            "Dios lo ayuda",
+            "el sueño lo alcanza",
+            "le rinde el día",
+            "le toca primero"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "dichos y refranes",
+        "dificultad": "facil",
+        "pregunta": "Completa el refrán: «El que mucho abarca...»",
+        "opciones": [
+            "poco aprieta",
+            "pronto se cansa",
+            "nada termina",
+            "todo lo pierde"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "dichos y refranes",
+        "dificultad": "facil",
+        "pregunta": "Completa el refrán: «Zapatero...»",
+        "opciones": [
+            "a tus zapatos",
+            "sin suela no camina",
+            "remienda lo tuyo",
+            "de poco cobra mucho"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "dichos y refranes",
+        "dificultad": "facil",
+        "pregunta": "Completa el refrán: «A falta de pan...»",
+        "opciones": [
+            "tortillas",
+            "galletas",
+            "buenas son las sobras",
+            "frijoles"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "dichos y refranes",
+        "dificultad": "media",
+        "pregunta": "Completa el refrán: «En casa del herrero...»",
+        "opciones": [
+            "azadón de palo",
+            "sobran los clavos",
+            "nunca falta el fuego",
+            "martillo de oro"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "dichos y refranes",
+        "dificultad": "media",
+        "pregunta": "Completa el refrán: «A caballo regalado no se le ve...»",
+        "opciones": ["el colmillo", "la herradura", "el pelaje", "la silla"],
+        "correcta": 0
+    },
+    {
+        "tema": "dichos y refranes",
+        "dificultad": "media",
+        "pregunta": "Completa el refrán: «No por mucho madrugar...»",
+        "opciones": [
+            "amanece más temprano",
+            "se llega primero",
+            "rinde más el día",
+            "se gana más dinero"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "dichos y refranes",
+        "dificultad": "media",
+        "pregunta": "Completa el refrán: «Cría cuervos y...»",
+        "opciones": [
+            "te sacarán los ojos",
+            "volarán lejos",
+            "te cantarán al alba",
+            "comerán tu maíz"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "dichos y refranes",
+        "dificultad": "media",
+        "pregunta": "Completa el refrán: «Árbol que crece torcido...»",
+        "opciones": [
+            "jamás su tronco endereza",
+            "da la mejor sombra",
+            "pronto lo cortan",
+            "no da buen fruto"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "dichos y refranes",
+        "dificultad": "media",
+        "pregunta": "Completa el refrán: «Candil de la calle...»",
+        "opciones": [
+            "oscuridad de su casa",
+            "luz de los vecinos",
+            "se apaga con el viento",
+            "no alumbra de día"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "dichos y refranes",
+        "dificultad": "media",
+        "pregunta": "Completa el refrán: «El muerto y el arrimado...»",
+        "opciones": [
+            "a los tres días apestan",
+            "no pagan la renta",
+            "nadie los quiere cargar",
+            "siempre estorban de noche"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "dichos y refranes",
+        "dificultad": "media",
+        "pregunta": "¿Qué significa el refrán «Cuando el río suena, agua lleva»?",
+        "opciones": [
+            "Todo rumor suele tener algo de cierto",
+            "Quien habla mucho sabe poco",
+            "Los problemas se van solos",
+            "Hay que actuar con calma"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "dichos y refranes",
+        "dificultad": "media",
+        "pregunta": "¿Qué significa «No hay que buscarle tres pies al gato»?",
+        "opciones": [
+            "No complicar lo que es sencillo",
+            "No confiar en extraños",
+            "No maltratar a los animales",
+            "No dejar las cosas a medias"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "dichos y refranes",
+        "dificultad": "media",
+        "pregunta": "¿Qué significa «A Dios rogando y con el mazo dando»?",
+        "opciones": [
+            "Además de pedir ayuda, hay que esforzarse",
+            "La violencia no resuelve nada",
+            "Quien reza no necesita trabajar",
+            "Los favores siempre se pagan"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "dichos y refranes",
+        "dificultad": "dificil",
+        "pregunta": "Completa el refrán: «Al mejor cazador...»",
+        "opciones": [
+            "se le va la liebre",
+            "le sobra la pólvora",
+            "lo sigue su perro",
+            "le toca la presa flaca"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "dichos y refranes",
+        "dificultad": "dificil",
+        "pregunta": "Completa el refrán: «El que nace para tamal...»",
+        "opciones": [
+            "del cielo le caen las hojas",
+            "nunca llega a atole",
+            "en la olla se queda",
+            "siempre encuentra salsa"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "dichos y refranes",
+        "dificultad": "dificil",
+        "pregunta": "Completa el refrán: «El que tiene más saliva...»",
+        "opciones": [
+            "traga más pinole",
+            "habla más recio",
+            "escupe más lejos",
+            "convence primero"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "dichos y refranes",
+        "dificultad": "dificil",
+        "pregunta": "Completa el refrán: «Más sabe el diablo por viejo...»",
+        "opciones": [
+            "que por diablo",
+            "que por sabio",
+            "que por astuto",
+            "que por malo"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "dichos y refranes",
+        "dificultad": "dificil",
+        "pregunta": "Completa el refrán: «Del plato a la boca...»",
+        "opciones": [
+            "se cae la sopa",
+            "hay un suspiro",
+            "se enfría el caldo",
+            "manda la cuchara"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "dichos y refranes",
+        "dificultad": "dificil",
+        "pregunta": "Completa el refrán: «La necesidad tiene cara de...»",
+        "opciones": ["hereje", "piedra", "santo", "hambre"],
+        "correcta": 0
+    },
+    {
+        "tema": "dichos y refranes",
+        "dificultad": "dificil",
+        "pregunta": "Completa el refrán: «Cada quien habla de la feria...»",
+        "opciones": [
+            "según le va en ella",
+            "aunque no haya ido",
+            "cuando ya se acabó",
+            "según lo que gastó"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "dichos y refranes",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué significa «Al nopal lo van a ver sólo cuando tiene tunas»?",
+        "opciones": [
+            "Algunos solo te buscan cuando les convienes",
+            "La paciencia trae recompensas",
+            "Lo bonito suele tener defectos",
+            "Cada cosa tiene su temporada"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "dichos y refranes",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué significa «El que con lobos anda, a aullar se enseña»?",
+        "opciones": [
+            "Uno adopta las costumbres de sus compañías",
+            "Hay que defenderse de los enemigos",
+            "Quien grita más consigue más",
+            "Los líderes se hacen con la práctica"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "dichos y refranes",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué significa «Gato con guantes no caza ratones»?",
+        "opciones": [
+            "Tantos miramientos impiden lograr las cosas",
+            "La elegancia abre puertas",
+            "Cada quien debe hacer su oficio",
+            "El que presume poco logra mucho"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "mitos y leyendas",
+        "dificultad": "facil",
+        "pregunta": "¿Quién es el rey de los dioses en la mitología griega?",
+        "opciones": ["Zeus", "Apolo", "Ares", "Cronos"],
+        "correcta": 0
+    },
+    {
+        "tema": "mitos y leyendas",
+        "dificultad": "facil",
+        "pregunta": "¿Quién era el dios mexica de la lluvia?",
+        "opciones": ["Tláloc", "Tezcatlipoca", "Xipe Tótec", "Mictlantecuhtli"],
+        "correcta": 0
+    },
+    {
+        "tema": "mitos y leyendas",
+        "dificultad": "facil",
+        "pregunta": "¿Qué criatura griega tiene cuerpo humano y cabeza de toro?",
+        "opciones": ["Minotauro", "Centauro", "Sátiro", "Cíclope"],
+        "correcta": 0
+    },
+    {
+        "tema": "mitos y leyendas",
+        "dificultad": "facil",
+        "pregunta": "¿Qué dios nórdico empuña el martillo Mjölnir?",
+        "opciones": ["Thor", "Odín", "Loki", "Tyr"],
+        "correcta": 0
+    },
+    {
+        "tema": "mitos y leyendas",
+        "dificultad": "facil",
+        "pregunta": "¿Qué personaje griego convertía en piedra a quien la miraba?",
+        "opciones": ["Medusa", "Circe", "Pandora", "Hidra"],
+        "correcta": 0
+    },
+    {
+        "tema": "mitos y leyendas",
+        "dificultad": "facil",
+        "pregunta": "¿Cuál era el punto débil de Aquiles?",
+        "opciones": ["El talón", "El cuello", "El pecho", "La rodilla"],
+        "correcta": 0
+    },
+    {
+        "tema": "mitos y leyendas",
+        "dificultad": "facil",
+        "pregunta": "¿Qué pareja de volcanes protagoniza una famosa leyenda de amor mexicana?",
+        "opciones": [
+            "Popocatépetl e Iztaccíhuatl",
+            "Paricutín y Ceboruco",
+            "Nevado de Toluca y La Malinche",
+            "Pico de Orizaba y Cofre de Perote"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "mitos y leyendas",
+        "dificultad": "facil",
+        "pregunta": "¿Qué dios griego gobierna el mar?",
+        "opciones": ["Poseidón", "Hades", "Hermes", "Hefesto"],
+        "correcta": 0
+    },
+    {
+        "tema": "mitos y leyendas",
+        "dificultad": "facil",
+        "pregunta": "¿En qué ciudad se encuentra el Callejón del Beso?",
+        "opciones": ["Guanajuato", "Morelia", "Zacatecas", "Querétaro"],
+        "correcta": 0
+    },
+    {
+        "tema": "mitos y leyendas",
+        "dificultad": "facil",
+        "pregunta": "¿Qué ser legendario se aparece a caballo, elegante y vestido de negro, ofreciendo riquezas?",
+        "opciones": [
+            "El Charro Negro",
+            "El Sombrerón",
+            "El Jinete sin Cabeza",
+            "El Catrín"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "mitos y leyendas",
+        "dificultad": "media",
+        "pregunta": "Según la tradición mexica, ¿qué animal ayudaba a las almas a cruzar hacia el Mictlán?",
+        "opciones": [
+            "El xoloitzcuintle",
+            "El jaguar",
+            "El tecolote",
+            "El águila"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "mitos y leyendas",
+        "dificultad": "media",
+        "pregunta": "¿Cuál era el nombre maya de la serpiente emplumada venerada en Chichén Itzá?",
+        "opciones": ["Kukulkán", "Chaac", "Itzamná", "Ah Puch"],
+        "correcta": 0
+    },
+    {
+        "tema": "mitos y leyendas",
+        "dificultad": "media",
+        "pregunta": "¿Quién era el dios egipcio con cabeza de chacal ligado a la momificación?",
+        "opciones": ["Anubis", "Horus", "Ra", "Seth"],
+        "correcta": 0
+    },
+    {
+        "tema": "mitos y leyendas",
+        "dificultad": "media",
+        "pregunta": "¿Cuántas cabezas suele tener Cerbero, el guardián del inframundo griego?",
+        "opciones": ["Tres", "Dos", "Siete", "Nueve"],
+        "correcta": 0
+    },
+    {
+        "tema": "mitos y leyendas",
+        "dificultad": "media",
+        "pregunta": "¿Qué titán robó el fuego para dárselo a los humanos?",
+        "opciones": ["Prometeo", "Atlas", "Cronos", "Epimeteo"],
+        "correcta": 0
+    },
+    {
+        "tema": "mitos y leyendas",
+        "dificultad": "media",
+        "pregunta": "¿En qué lugar de la Ciudad de México está la famosa Isla de las Muñecas?",
+        "opciones": ["Xochimilco", "Coyoacán", "Chapultepec", "Tlalpan"],
+        "correcta": 0
+    },
+    {
+        "tema": "mitos y leyendas",
+        "dificultad": "media",
+        "pregunta": "¿Cómo se llaman los pequeños duendes guardianes de las leyendas mayas?",
+        "opciones": ["Aluxes", "Chaneques", "Nahuales", "Tlaloques"],
+        "correcta": 0
+    },
+    {
+        "tema": "mitos y leyendas",
+        "dificultad": "media",
+        "pregunta": "¿Dónde se hizo famoso el chupacabras con los primeros reportes en 1995?",
+        "opciones": ["Puerto Rico", "México", "Chile", "Texas"],
+        "correcta": 0
+    },
+    {
+        "tema": "mitos y leyendas",
+        "dificultad": "media",
+        "pregunta": "¿Cómo llamaban los griegos al héroe que los romanos conocían como Hércules?",
+        "opciones": ["Heracles", "Perseo", "Teseo", "Jasón"],
+        "correcta": 0
+    },
+    {
+        "tema": "mitos y leyendas",
+        "dificultad": "media",
+        "pregunta": "¿Qué castigo recibió Sísifo?",
+        "opciones": [
+            "Empujar una roca cuesta arriba sin fin",
+            "Sostener el cielo sobre sus hombros",
+            "Sufrir sed rodeado de agua",
+            "Girar eternamente en una rueda"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "mitos y leyendas",
+        "dificultad": "dificil",
+        "pregunta": "Según Hesíodo, ¿qué recipiente abrió Pandora?",
+        "opciones": ["Una tinaja", "Una caja", "Un cofre", "Una bolsa"],
+        "correcta": 0
+    },
+    {
+        "tema": "mitos y leyendas",
+        "dificultad": "dificil",
+        "pregunta": "¿Cómo se llama el inframundo en el Popol Vuh?",
+        "opciones": ["Xibalbá", "Mictlán", "Tlalocan", "Aztlán"],
+        "correcta": 0
+    },
+    {
+        "tema": "mitos y leyendas",
+        "dificultad": "dificil",
+        "pregunta": "¿Quiénes son los héroes gemelos del Popol Vuh?",
+        "opciones": [
+            "Hunahpú e Ixbalanqué",
+            "Gucumatz y Tepeu",
+            "Itzamná e Ixchel",
+            "Balam Quitzé y Balam Acab"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "mitos y leyendas",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué diosa, hermana de Huitzilopochtli, se asocia con la Luna?",
+        "opciones": [
+            "Coyolxauhqui",
+            "Coatlicue",
+            "Chalchiuhtlicue",
+            "Xochiquétzal"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "mitos y leyendas",
+        "dificultad": "dificil",
+        "pregunta": "¿Cómo se llamaba el caballo alado que, según el mito, nació de la sangre de Medusa?",
+        "opciones": ["Pegaso", "Arión", "Sleipnir", "Bucéfalo"],
+        "correcta": 0
+    },
+    {
+        "tema": "mitos y leyendas",
+        "dificultad": "dificil",
+        "pregunta": "¿Cuántas patas tiene Sleipnir, el caballo de Odín?",
+        "opciones": ["Ocho", "Cuatro", "Seis", "Doce"],
+        "correcta": 0
+    },
+    {
+        "tema": "mitos y leyendas",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué poema de Homero termina antes de que aparezca el caballo de Troya?",
+        "opciones": ["La Ilíada", "La Odisea", "La Eneida", "La Teogonía"],
+        "correcta": 0
+    },
+    {
+        "tema": "mitos y leyendas",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué diosa maya se relaciona con la Luna, el parto y la medicina?",
+        "opciones": ["Ixchel", "Ixtab", "Xmucané", "Xquic"],
+        "correcta": 0
+    },
+    {
+        "tema": "mitos y leyendas",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué diosa mexica es representada con una falda de serpientes?",
+        "opciones": ["Coatlicue", "Mayahuel", "Centéotl", "Tlazoltéotl"],
+        "correcta": 0
+    },
+    {
+        "tema": "mitos y leyendas",
+        "dificultad": "dificil",
+        "pregunta": "En la mitología nórdica, ¿cómo se llama el árbol que une los mundos?",
+        "opciones": ["Yggdrasil", "Bifrost", "Valhalla", "Midgard"],
+        "correcta": 0
+    },
+    {
+        "tema": "nostalgia",
+        "dificultad": "facil",
+        "pregunta": "¿Cómo se llamaba la mascota virtual de bolsillo que había que alimentar y cuidar?",
+        "opciones": ["Tamagotchi", "Furby", "Digimon", "Neopet"],
+        "correcta": 0
+    },
+    {
+        "tema": "nostalgia",
+        "dificultad": "facil",
+        "pregunta": "¿De qué grupo juvenil formaban parte Anahí y Dulce María en los años 2000?",
+        "opciones": ["RBD", "Kabah", "OV7", "Jeans"],
+        "correcta": 0
+    },
+    {
+        "tema": "nostalgia",
+        "dificultad": "facil",
+        "pregunta": "¿Qué dúo español popularizó la Macarena en los años noventa?",
+        "opciones": ["Los del Río", "Las Ketchup", "Azúcar Moreno", "Estopa"],
+        "correcta": 0
+    },
+    {
+        "tema": "nostalgia",
+        "dificultad": "facil",
+        "pregunta": "¿Qué se usaba comúnmente para rebobinar un casete a mano?",
+        "opciones": ["Una pluma", "Una moneda", "Un clip", "Una llave"],
+        "correcta": 0
+    },
+    {
+        "tema": "nostalgia",
+        "dificultad": "facil",
+        "pregunta": "¿Qué fichas redondas coleccionables salían en las bolsas de frituras?",
+        "opciones": ["Tazos", "Canicas", "Estampas", "Trompos"],
+        "correcta": 0
+    },
+    {
+        "tema": "nostalgia",
+        "dificultad": "facil",
+        "pregunta": "¿Qué juguete peludo parlante, parecido a un búho, se puso de moda a fines de los noventa?",
+        "opciones": ["Furby", "Gizmo", "Teletubby", "Tamagotchi"],
+        "correcta": 0
+    },
+    {
+        "tema": "nostalgia",
+        "dificultad": "facil",
+        "pregunta": "¿Qué programa de mensajería de Microsoft permitía mandar «zumbidos»?",
+        "opciones": ["MSN Messenger", "ICQ", "Skype", "Yahoo Messenger"],
+        "correcta": 0
+    },
+    {
+        "tema": "nostalgia",
+        "dificultad": "facil",
+        "pregunta": "¿Cuántas integrantes tenían originalmente las Spice Girls?",
+        "opciones": ["Cinco", "Cuatro", "Tres", "Seis"],
+        "correcta": 0
+    },
+    {
+        "tema": "nostalgia",
+        "dificultad": "facil",
+        "pregunta": "¿Qué trío español cantaba Aserejé?",
+        "opciones": ["Las Ketchup", "Las Niñas", "Bellepop", "Sonia y Selena"],
+        "correcta": 0
+    },
+    {
+        "tema": "nostalgia",
+        "dificultad": "facil",
+        "pregunta": "¿Qué conductor estuvo al frente del programa Otro rollo?",
+        "opciones": [
+            "Adal Ramones",
+            "Eugenio Derbez",
+            "Facundo",
+            "Omar Chaparro"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "nostalgia",
+        "dificultad": "media",
+        "pregunta": "¿Qué marca mexicana vendía juegos de química y ciencia para niños?",
+        "opciones": ["Mi Alegría", "Lili Ledy", "Apache", "Plastimarx"],
+        "correcta": 0
+    },
+    {
+        "tema": "nostalgia",
+        "dificultad": "media",
+        "pregunta": "¿Con qué nombre se conocía antes al grupo OV7?",
+        "opciones": ["La Onda Vaselina", "Timbiriche", "Mercurio", "Kairo"],
+        "correcta": 0
+    },
+    {
+        "tema": "nostalgia",
+        "dificultad": "media",
+        "pregunta": "¿Quién protagonizó la telenovela infantil Carita de ángel?",
+        "opciones": ["Daniela Aedo", "Daniela Luján", "Belinda", "Danna Paola"],
+        "correcta": 0
+    },
+    {
+        "tema": "nostalgia",
+        "dificultad": "media",
+        "pregunta": "¿Quién ganó la primera generación de La Academia?",
+        "opciones": ["Myriam Montemayor", "Yuridia", "Toñita", "Víctor García"],
+        "correcta": 0
+    },
+    {
+        "tema": "nostalgia",
+        "dificultad": "media",
+        "pregunta": "¿En qué año se lanzó Windows XP?",
+        "opciones": ["2001", "1998", "2000", "2003"],
+        "correcta": 0
+    },
+    {
+        "tema": "nostalgia",
+        "dificultad": "media",
+        "pregunta": "¿Qué juguete giratorio se lanzaba a una arena para combatir?",
+        "opciones": ["Beyblade", "Yoyo", "Bakugan", "Balero"],
+        "correcta": 0
+    },
+    {
+        "tema": "nostalgia",
+        "dificultad": "media",
+        "pregunta": "¿Qué marca de celulares popularizó el juego de la viborita en sus equipos?",
+        "opciones": ["Nokia", "Motorola", "Sony Ericsson", "Siemens"],
+        "correcta": 0
+    },
+    {
+        "tema": "nostalgia",
+        "dificultad": "media",
+        "pregunta": "¿Qué actriz y cantante protagonizó Amigos x siempre?",
+        "opciones": ["Belinda", "Anahí", "Danna Paola", "Dulce María"],
+        "correcta": 0
+    },
+    {
+        "tema": "nostalgia",
+        "dificultad": "media",
+        "pregunta": "¿Cómo se llamaba el reproductor de música portátil que Apple lanzó en 2001?",
+        "opciones": ["iPod", "Walkman", "Discman", "Zune"],
+        "correcta": 0
+    },
+    {
+        "tema": "nostalgia",
+        "dificultad": "media",
+        "pregunta": "¿Qué línea de figuras de acción tenía como héroe a Josh McGrath?",
+        "opciones": ["Max Steel", "Action Man", "G.I. Joe", "Power Rangers"],
+        "correcta": 0
+    },
+    {
+        "tema": "nostalgia",
+        "dificultad": "dificil",
+        "pregunta": "¿Cuánto almacenaba el disquete de 3.5 pulgadas de alta densidad?",
+        "opciones": ["1.44 MB", "3.5 MB", "700 MB", "1.44 GB"],
+        "correcta": 0
+    },
+    {
+        "tema": "nostalgia",
+        "dificultad": "dificil",
+        "pregunta": "¿En qué año se estrenó en Estados Unidos la serie Mighty Morphin Power Rangers?",
+        "opciones": ["1993", "1990", "1996", "1998"],
+        "correcta": 0
+    },
+    {
+        "tema": "nostalgia",
+        "dificultad": "dificil",
+        "pregunta": "¿En qué país nació el Tamagotchi?",
+        "opciones": ["Japón", "Estados Unidos", "China", "Corea del Sur"],
+        "correcta": 0
+    },
+    {
+        "tema": "nostalgia",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué empresa lanzó la consola portátil Game Gear?",
+        "opciones": ["Sega", "Nintendo", "Atari", "Sony"],
+        "correcta": 0
+    },
+    {
+        "tema": "nostalgia",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué actriz protagonizó la telenovela El diario de Daniela?",
+        "opciones": [
+            "Daniela Luján",
+            "Daniela Aedo",
+            "Martha Sabrina",
+            "Natasha Dupeyrón"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "nostalgia",
+        "dificultad": "dificil",
+        "pregunta": "¿En qué año lanzó Nintendo el Game Boy en Japón?",
+        "opciones": ["1989", "1985", "1991", "1994"],
+        "correcta": 0
+    },
+    {
+        "tema": "nostalgia",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué empresa lanzó el Walkman en 1979?",
+        "opciones": ["Sony", "Panasonic", "Aiwa", "Philips"],
+        "correcta": 0
+    },
+    {
+        "tema": "nostalgia",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué grupo grabó la canción Bye Bye Bye?",
+        "opciones": ["NSYNC", "Backstreet Boys", "Five", "98 Degrees"],
+        "correcta": 0
+    },
+    {
+        "tema": "nostalgia",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué servicio permitía descargar música compartida y sacudió a las disqueras en 1999?",
+        "opciones": ["Napster", "Ares", "LimeWire", "iTunes"],
+        "correcta": 0
+    },
+    {
+        "tema": "nostalgia",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué red social permitía elegir y mostrar a tus mejores amigos en un «Top 8»?",
+        "opciones": ["MySpace", "Hi5", "Facebook", "Metroflog"],
+        "correcta": 0
+    },
+    {
+        "tema": "nostalgia",
+        "dificultad": "facil",
+        "pregunta": "En los años 80, ¿qué auto se convirtió en máquina del tiempo en Volver al futuro?",
+        "opciones": ["DeLorean", "Mustang", "Corvette", "Camaro"],
+        "correcta": 0
+    },
+    {
+        "tema": "nostalgia",
+        "dificultad": "facil",
+        "pregunta": "¿De qué país era el grupo ABBA, éxito de los años 70?",
+        "opciones": ["Suecia", "Inglaterra", "Noruega", "Países Bajos"],
+        "correcta": 0
+    },
+    {
+        "tema": "nostalgia",
+        "dificultad": "facil",
+        "pregunta": "¿Qué conductor estuvo al frente de Siempre en domingo?",
+        "opciones": [
+            "Raúl Velasco",
+            "Paco Stanley",
+            "Jorge Ortiz de Pinedo",
+            "César Costa"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "nostalgia",
+        "dificultad": "facil",
+        "pregunta": "¿Cómo se llama el príncipe que se transforma en He-Man?",
+        "opciones": ["Adam", "Randor", "Eric", "Arturo"],
+        "correcta": 0
+    },
+    {
+        "tema": "nostalgia",
+        "dificultad": "facil",
+        "pregunta": "¿Qué consola de Nintendo, lanzada en 2006, se jugaba moviendo el control en el aire?",
+        "opciones": ["Wii", "GameCube", "DS", "Nintendo 64"],
+        "correcta": 0
+    },
+    {
+        "tema": "nostalgia",
+        "dificultad": "media",
+        "pregunta": "¿Cómo se llamaba la mascota del Mundial de México 1986?",
+        "opciones": ["Pique", "Juanito", "Naranjito", "Striker"],
+        "correcta": 0
+    },
+    {
+        "tema": "nostalgia",
+        "dificultad": "media",
+        "pregunta": "¿Qué trío femenino mexicano de los 80 cantaba No controles?",
+        "opciones": ["Flans", "Pandora", "Fandango", "Jeans"],
+        "correcta": 0
+    },
+    {
+        "tema": "nostalgia",
+        "dificultad": "media",
+        "pregunta": "¿En qué isla se formó el grupo Menudo a finales de los 70?",
+        "opciones": ["Puerto Rico", "Cuba", "República Dominicana", "Jamaica"],
+        "correcta": 0
+    },
+    {
+        "tema": "nostalgia",
+        "dificultad": "media",
+        "pregunta": "¿Quién protagonizó junto a Olivia Newton-John la película Vaselina (1978)?",
+        "opciones": [
+            "John Travolta",
+            "Patrick Swayze",
+            "Richard Gere",
+            "Kevin Bacon"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "nostalgia",
+        "dificultad": "media",
+        "pregunta": "¿Qué actriz reemplazó a Belinda en la telenovela Cómplices al rescate?",
+        "opciones": [
+            "Daniela Luján",
+            "Daniela Aedo",
+            "Danna Paola",
+            "Martha Sabrina"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "nostalgia",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué grupo puso la mayor parte del sonido disco en Fiebre de sábado por la noche (1977)?",
+        "opciones": [
+            "Bee Gees",
+            "ABBA",
+            "Village People",
+            "Earth, Wind & Fire"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "nostalgia",
+        "dificultad": "dificil",
+        "pregunta": "¿De qué nacionalidad es el inventor del cubo de Rubik, creado en los años 70?",
+        "opciones": ["Húngara", "Rusa", "Polaca", "Alemana"],
+        "correcta": 0
+    },
+    {
+        "tema": "nostalgia",
+        "dificultad": "dificil",
+        "pregunta": "¿En qué año salió a la venta el álbum Thriller de Michael Jackson?",
+        "opciones": ["1982", "1984", "1979", "1987"],
+        "correcta": 0
+    },
+    {
+        "tema": "nostalgia",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué mascota tuvo el Mundial de México 1970?",
+        "opciones": ["Juanito", "Pique", "Willie", "Gauchito"],
+        "correcta": 0
+    },
+    {
+        "tema": "nostalgia",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué marca lanzó el delgado celular plegable RAZR V3?",
+        "opciones": ["Motorola", "Nokia", "Samsung", "LG"],
+        "correcta": 0
+    },
+    {
+        "tema": "historia",
+        "dificultad": "facil",
+        "pregunta": "¿Qué emperador mexica recibió a Hernán Cortés en 1519?",
+        "opciones": [
+            "Moctezuma Xocoyotzin",
+            "Cuauhtémoc",
+            "Cuitláhuac",
+            "Ahuízotl"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "historia",
+        "dificultad": "media",
+        "pregunta": "¿Quién gobernó México durante el periodo conocido como el Porfiriato?",
+        "opciones": [
+            "Porfirio Díaz",
+            "Manuel González",
+            "Sebastián Lerdo de Tejada",
+            "Victoriano Huerta"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "historia",
+        "dificultad": "dificil",
+        "pregunta": "¿En qué año se consumó la Independencia de México?",
+        "opciones": ["1821", "1810", "1824", "1836"],
+        "correcta": 0
+    },
+    {
+        "tema": "historia",
+        "dificultad": "dificil",
+        "pregunta": "¿En qué ciudad fue asesinado Julio César?",
+        "opciones": ["Roma", "Atenas", "Alejandría", "Cartago"],
+        "correcta": 0
+    },
+    {
+        "tema": "deportes",
+        "dificultad": "facil",
+        "pregunta": "¿En qué deporte se usa una raqueta y un gallito o volante?",
+        "opciones": ["Bádminton", "Tenis de mesa", "Squash", "Pádel"],
+        "correcta": 0
+    },
+    {
+        "tema": "deportes",
+        "dificultad": "facil",
+        "pregunta": "¿Cuántos puntos vale un tiro libre en básquetbol?",
+        "opciones": ["1", "2", "3", "4"],
+        "correcta": 0
+    },
+    {
+        "tema": "deportes",
+        "dificultad": "facil",
+        "pregunta": "¿De qué color es la tarjeta con la que un árbitro de fútbol expulsa a un jugador?",
+        "opciones": ["Roja", "Amarilla", "Azul", "Negra"],
+        "correcta": 0
+    },
+    {
+        "tema": "deportes",
+        "dificultad": "media",
+        "pregunta": "¿En qué deporte se disputa la Copa Davis?",
+        "opciones": ["Tenis", "Golf", "Vela", "Polo"],
+        "correcta": 0
+    },
+    {
+        "tema": "deportes",
+        "dificultad": "media",
+        "pregunta": "¿Cuántos hoyos tiene una ronda completa de golf?",
+        "opciones": ["18", "9", "12", "21"],
+        "correcta": 0
+    },
+    {
+        "tema": "deportes",
+        "dificultad": "media",
+        "pregunta": "¿En qué deporte se usa el término «jaque mate»?",
+        "opciones": ["Ajedrez", "Esgrima", "Billar", "Damas chinas"],
+        "correcta": 0
+    },
+    {
+        "tema": "deportes",
+        "dificultad": "dificil",
+        "pregunta": "¿Cada cuántos años se juega normalmente la Copa Mundial femenil de la FIFA?",
+        "opciones": ["4", "2", "3", "5"],
+        "correcta": 0
+    },
+    {
+        "tema": "deportes",
+        "dificultad": "dificil",
+        "pregunta": "¿En qué país se originó el judo?",
+        "opciones": ["Japón", "China", "Corea del Sur", "Tailandia"],
+        "correcta": 0
+    },
+    {
+        "tema": "deportes",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué trofeo se entrega al campeón de la NHL?",
+        "opciones": [
+            "La Copa Stanley",
+            "El trofeo Vince Lombardi",
+            "El trofeo Larry O'Brien",
+            "La Copa Ryder"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "deportes",
+        "dificultad": "dificil",
+        "pregunta": "¿Cuántos jugadores por equipo hay en la cancha en un partido de waterpolo, contando al portero?",
+        "opciones": ["7", "5", "6", "9"],
+        "correcta": 0
+    },
+    {
+        "tema": "peliculas",
+        "dificultad": "facil",
+        "pregunta": "¿Cómo se llama el muñeco de nieve de Frozen?",
+        "opciones": ["Olaf", "Sven", "Kristoff", "Hans"],
+        "correcta": 0
+    },
+    {
+        "tema": "peliculas",
+        "dificultad": "facil",
+        "pregunta": "¿Qué superhéroe usa un escudo redondo con una estrella?",
+        "opciones": ["Capitán América", "Thor", "Hulk", "Linterna Verde"],
+        "correcta": 0
+    },
+    {
+        "tema": "peliculas",
+        "dificultad": "facil",
+        "pregunta": "¿Cómo se llama la rata que quiere ser chef en Ratatouille?",
+        "opciones": ["Remy", "Emile", "Linguini", "Gusteau"],
+        "correcta": 0
+    },
+    {
+        "tema": "peliculas",
+        "dificultad": "media",
+        "pregunta": "¿Qué actor interpretó a Iron Man en el Universo Cinematográfico de Marvel?",
+        "opciones": [
+            "Robert Downey Jr.",
+            "Chris Evans",
+            "Mark Ruffalo",
+            "Chris Hemsworth"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "peliculas",
+        "dificultad": "media",
+        "pregunta": "¿Quién es el verdadero padre de Luke Skywalker?",
+        "opciones": ["Darth Vader", "Obi-Wan Kenobi", "Yoda", "Han Solo"],
+        "correcta": 0
+    },
+    {
+        "tema": "peliculas",
+        "dificultad": "media",
+        "pregunta": "¿Qué película mexicana del año 2000 dirigió Alejandro G. Iñárritu?",
+        "opciones": [
+            "Amores perros",
+            "Y tu mamá también",
+            "El crimen del padre Amaro",
+            "Sexo, pudor y lágrimas"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "peliculas",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué película surcoreana ganó el Óscar a mejor película en 2020?",
+        "opciones": ["Parásitos", "Oldboy", "Minari", "Tren a Busan"],
+        "correcta": 0
+    },
+    {
+        "tema": "peliculas",
+        "dificultad": "dificil",
+        "pregunta": "¿Quién dirigió El padrino?",
+        "opciones": [
+            "Francis Ford Coppola",
+            "Martin Scorsese",
+            "Brian De Palma",
+            "Sergio Leone"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "peliculas",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué actriz interpretó a Dorothy en El mago de Oz (1939)?",
+        "opciones": [
+            "Judy Garland",
+            "Shirley Temple",
+            "Vivien Leigh",
+            "Bette Davis"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "peliculas",
+        "dificultad": "dificil",
+        "pregunta": "¿Quién dirigió Los olvidados (1950)?",
+        "opciones": [
+            "Luis Buñuel",
+            "Emilio Fernández",
+            "Ismael Rodríguez",
+            "Roberto Gavaldón"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "ciencias",
+        "dificultad": "facil",
+        "pregunta": "¿Qué estrella está en el centro de nuestro sistema solar?",
+        "opciones": ["El Sol", "Sirio", "La estrella Polar", "Betelgeuse"],
+        "correcta": 0
+    },
+    {
+        "tema": "ciencias",
+        "dificultad": "facil",
+        "pregunta": "¿En qué estado de la materia está el hielo?",
+        "opciones": ["Sólido", "Líquido", "Gaseoso", "Plasma"],
+        "correcta": 0
+    },
+    {
+        "tema": "ciencias",
+        "dificultad": "facil",
+        "pregunta": "¿Cuántos sentidos se mencionan tradicionalmente en el ser humano?",
+        "opciones": ["5", "4", "6", "7"],
+        "correcta": 0
+    },
+    {
+        "tema": "ciencias",
+        "dificultad": "facil",
+        "pregunta": "¿Qué órganos usamos principalmente para respirar?",
+        "opciones": ["Los pulmones", "Los riñones", "El páncreas", "El bazo"],
+        "correcta": 0
+    },
+    {
+        "tema": "ciencias",
+        "dificultad": "facil",
+        "pregunta": "¿Cuál es el satélite natural de la Tierra?",
+        "opciones": ["La Luna", "Titán", "Europa", "Fobos"],
+        "correcta": 0
+    },
+    {
+        "tema": "ciencias",
+        "dificultad": "media",
+        "pregunta": "¿Cuál es el órgano más grande del cuerpo humano?",
+        "opciones": [
+            "La piel",
+            "El hígado",
+            "El intestino delgado",
+            "El cerebro"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "ciencias",
+        "dificultad": "media",
+        "pregunta": "¿Qué fuerza nos mantiene sobre la superficie de la Tierra?",
+        "opciones": [
+            "La gravedad",
+            "El magnetismo",
+            "La fricción",
+            "La inercia"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "ciencias",
+        "dificultad": "media",
+        "pregunta": "¿Cuántos huesos tiene normalmente un adulto?",
+        "opciones": ["206", "186", "226", "306"],
+        "correcta": 0
+    },
+    {
+        "tema": "ciencias",
+        "dificultad": "media",
+        "pregunta": "¿Qué gas absorben las plantas para hacer la fotosíntesis?",
+        "opciones": ["Dióxido de carbono", "Nitrógeno", "Helio", "Ozono"],
+        "correcta": 0
+    },
+    {
+        "tema": "ciencias",
+        "dificultad": "media",
+        "pregunta": "¿Cuál es el símbolo químico del sodio?",
+        "opciones": ["Na", "So", "Sd", "S"],
+        "correcta": 0
+    },
+    {
+        "tema": "ciencias",
+        "dificultad": "dificil",
+        "pregunta": "¿Cuál es el planeta más caliente del sistema solar?",
+        "opciones": ["Venus", "Mercurio", "Marte", "Júpiter"],
+        "correcta": 0
+    },
+    {
+        "tema": "ciencias",
+        "dificultad": "dificil",
+        "pregunta": "¿Cuál es el material natural más duro en la escala de Mohs?",
+        "opciones": ["Diamante", "Cuarzo", "Topacio", "Corindón"],
+        "correcta": 0
+    },
+    {
+        "tema": "ciencias",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué tipo de sangre se considera donante universal de glóbulos rojos?",
+        "opciones": ["O negativo", "AB positivo", "O positivo", "AB negativo"],
+        "correcta": 0
+    },
+    {
+        "tema": "ciencias",
+        "dificultad": "dificil",
+        "pregunta": "¿Quién propuso la teoría de la evolución por selección natural junto con Alfred Russel Wallace?",
+        "opciones": [
+            "Charles Darwin",
+            "Gregor Mendel",
+            "Louis Pasteur",
+            "Jean-Baptiste Lamarck"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "ciencias",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué partícula del átomo tiene carga negativa?",
+        "opciones": ["Electrón", "Protón", "Neutrón", "Fotón"],
+        "correcta": 0
+    },
+    {
+        "tema": "cultura general",
+        "dificultad": "facil",
+        "pregunta": "¿Cuántos colores se mencionan tradicionalmente en el arcoíris?",
+        "opciones": ["7", "5", "6", "8"],
+        "correcta": 0
+    },
+    {
+        "tema": "cultura general",
+        "dificultad": "facil",
+        "pregunta": "¿Cuántos meses del año tienen 31 días?",
+        "opciones": ["7", "6", "5", "8"],
+        "correcta": 0
+    },
+    {
+        "tema": "cultura general",
+        "dificultad": "facil",
+        "pregunta": "¿Qué figura tiene tres lados?",
+        "opciones": ["Triángulo", "Cuadrado", "Pentágono", "Rombo"],
+        "correcta": 0
+    },
+    {
+        "tema": "cultura general",
+        "dificultad": "facil",
+        "pregunta": "¿Cuál es el primer mes del año?",
+        "opciones": ["Enero", "Diciembre", "Marzo", "Febrero"],
+        "correcta": 0
+    },
+    {
+        "tema": "cultura general",
+        "dificultad": "facil",
+        "pregunta": "¿Cuántas unidades hay en una docena?",
+        "opciones": ["12", "10", "13", "20"],
+        "correcta": 0
+    },
+    {
+        "tema": "cultura general",
+        "dificultad": "media",
+        "pregunta": "¿Qué significan las siglas ONU?",
+        "opciones": [
+            "Organización de las Naciones Unidas",
+            "Orden Nacional Universal",
+            "Oficina de Naciones Unificadas",
+            "Organismo de Normas Unidas"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "cultura general",
+        "dificultad": "media",
+        "pregunta": "¿Cuántos grados tiene un ángulo recto?",
+        "opciones": ["90", "45", "180", "360"],
+        "correcta": 0
+    },
+    {
+        "tema": "cultura general",
+        "dificultad": "media",
+        "pregunta": "¿De qué país fue un regalo la Estatua de la Libertad?",
+        "opciones": ["Francia", "Inglaterra", "España", "Italia"],
+        "correcta": 0
+    },
+    {
+        "tema": "cultura general",
+        "dificultad": "media",
+        "pregunta": "¿Cuál es la moneda del Reino Unido?",
+        "opciones": ["Libra esterlina", "Euro", "Franco", "Corona"],
+        "correcta": 0
+    },
+    {
+        "tema": "cultura general",
+        "dificultad": "media",
+        "pregunta": "¿Cuántos años abarca una década?",
+        "opciones": ["10", "5", "20", "100"],
+        "correcta": 0
+    },
+    {
+        "tema": "cultura general",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué número romano representa la letra D?",
+        "opciones": ["500", "50", "100", "1000"],
+        "correcta": 0
+    },
+    {
+        "tema": "cultura general",
+        "dificultad": "dificil",
+        "pregunta": "¿Cuántos husos horarios teóricos de una hora hay en la Tierra?",
+        "opciones": ["24", "12", "36", "48"],
+        "correcta": 0
+    },
+    {
+        "tema": "cultura general",
+        "dificultad": "dificil",
+        "pregunta": "¿Cuál es el idioma con más hablantes nativos en el mundo?",
+        "opciones": ["Chino mandarín", "Inglés", "Español", "Hindi"],
+        "correcta": 0
+    },
+    {
+        "tema": "cultura general",
+        "dificultad": "dificil",
+        "pregunta": "¿En qué ciudad está el museo del Louvre?",
+        "opciones": ["París", "Londres", "Madrid", "Florencia"],
+        "correcta": 0
+    },
+    {
+        "tema": "cultura general",
+        "dificultad": "dificil",
+        "pregunta": "¿Cómo se le llama a un periodo de mil años?",
+        "opciones": ["Milenio", "Centuria", "Sexenio", "Era"],
+        "correcta": 0
+    },
+    {
+        "tema": "arte y literatura",
+        "dificultad": "facil",
+        "pregunta": "¿Qué escritor creó al detective Sherlock Holmes?",
+        "opciones": [
+            "Arthur Conan Doyle",
+            "Agatha Christie",
+            "Edgar Allan Poe",
+            "Julio Verne"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "arte y literatura",
+        "dificultad": "facil",
+        "pregunta": "¿En qué cuento una niña pierde una zapatilla de cristal al dar la medianoche?",
+        "opciones": [
+            "Cenicienta",
+            "Blancanieves",
+            "La bella durmiente",
+            "Rapunzel"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "arte y literatura",
+        "dificultad": "facil",
+        "pregunta": "¿Quién es el fiel escudero de Don Quijote?",
+        "opciones": [
+            "Sancho Panza",
+            "Sansón Carrasco",
+            "Rocinante",
+            "Lazarillo"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "arte y literatura",
+        "dificultad": "facil",
+        "pregunta": "¿Qué colores primarios se usan tradicionalmente en pintura?",
+        "opciones": [
+            "Rojo, amarillo y azul",
+            "Verde, naranja y morado",
+            "Blanco, negro y gris",
+            "Rosa, café y celeste"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "arte y literatura",
+        "dificultad": "facil",
+        "pregunta": "¿Quién escribió Veinte mil leguas de viaje submarino?",
+        "opciones": [
+            "Julio Verne",
+            "H. G. Wells",
+            "Herman Melville",
+            "Robert Louis Stevenson"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "arte y literatura",
+        "dificultad": "media",
+        "pregunta": "¿Quién pintó el techo de la Capilla Sixtina?",
+        "opciones": [
+            "Miguel Ángel",
+            "Rafael",
+            "Leonardo da Vinci",
+            "Botticelli"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "arte y literatura",
+        "dificultad": "media",
+        "pregunta": "¿Quién escribió La Odisea, según la tradición?",
+        "opciones": ["Homero", "Virgilio", "Sófocles", "Hesíodo"],
+        "correcta": 0
+    },
+    {
+        "tema": "arte y literatura",
+        "dificultad": "media",
+        "pregunta": "¿Quién escribió Como agua para chocolate?",
+        "opciones": [
+            "Laura Esquivel",
+            "Ángeles Mastretta",
+            "Elena Poniatowska",
+            "Isabel Allende"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "arte y literatura",
+        "dificultad": "media",
+        "pregunta": "¿Quién esculpió El pensador?",
+        "opciones": ["Auguste Rodin", "Donatello", "Bernini", "Henry Moore"],
+        "correcta": 0
+    },
+    {
+        "tema": "arte y literatura",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué poetisa novohispana fue llamada la Décima Musa?",
+        "opciones": [
+            "Sor Juana Inés de la Cruz",
+            "Rosario Castellanos",
+            "Guadalupe Amor",
+            "Gabriela Mistral"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "arte y literatura",
+        "dificultad": "dificil",
+        "pregunta": "¿Quién escribió 1984?",
+        "opciones": [
+            "George Orwell",
+            "Aldous Huxley",
+            "Ray Bradbury",
+            "H. G. Wells"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "arte y literatura",
+        "dificultad": "dificil",
+        "pregunta": "¿Quién pintó El grito?",
+        "opciones": [
+            "Edvard Munch",
+            "Gustav Klimt",
+            "Egon Schiele",
+            "James Ensor"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "arte y literatura",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué escritora mexicana publicó Balún Canán?",
+        "opciones": [
+            "Rosario Castellanos",
+            "Elena Garro",
+            "Nellie Campobello",
+            "Amparo Dávila"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "arte y literatura",
+        "dificultad": "dificil",
+        "pregunta": "¿Quién pintó El nacimiento de Venus?",
+        "opciones": ["Sandro Botticelli", "Tiziano", "Rafael", "Caravaggio"],
+        "correcta": 0
+    },
+    {
+        "tema": "arte y literatura",
+        "dificultad": "dificil",
+        "pregunta": "¿Quién escribió Los miserables?",
+        "opciones": [
+            "Victor Hugo",
+            "Alexandre Dumas",
+            "Honoré de Balzac",
+            "Émile Zola"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "comida",
+        "dificultad": "facil",
+        "pregunta": "¿Qué alimento producen las gallinas y se usa en omelettes?",
+        "opciones": ["Huevo", "Queso", "Tocino", "Mantequilla"],
+        "correcta": 0
+    },
+    {
+        "tema": "comida",
+        "dificultad": "facil",
+        "pregunta": "¿De qué se hace principalmente el queso?",
+        "opciones": ["Leche", "Harina", "Soya cruda", "Huevo"],
+        "correcta": 0
+    },
+    {
+        "tema": "comida",
+        "dificultad": "facil",
+        "pregunta": "¿Qué grano es la base de las palomitas?",
+        "opciones": ["Maíz", "Trigo", "Arroz", "Sorgo"],
+        "correcta": 0
+    },
+    {
+        "tema": "comida",
+        "dificultad": "facil",
+        "pregunta": "¿Con qué fruto se elabora principalmente la salsa cátsup?",
+        "opciones": ["Jitomate", "Betabel", "Fresa", "Pimiento"],
+        "correcta": 0
+    },
+    {
+        "tema": "comida",
+        "dificultad": "media",
+        "pregunta": "¿De qué semilla se obtiene el chocolate?",
+        "opciones": ["Cacao", "Café", "Ajonjolí", "Cacahuate"],
+        "correcta": 0
+    },
+    {
+        "tema": "comida",
+        "dificultad": "media",
+        "pregunta": "¿Qué chile seco es en realidad un jalapeño ahumado?",
+        "opciones": ["Chipotle", "Guajillo", "Ancho", "Pasilla"],
+        "correcta": 0
+    },
+    {
+        "tema": "comida",
+        "dificultad": "media",
+        "pregunta": "¿De qué país es originario el kimchi?",
+        "opciones": ["Corea", "Japón", "China", "Vietnam"],
+        "correcta": 0
+    },
+    {
+        "tema": "comida",
+        "dificultad": "media",
+        "pregunta": "¿Qué ingrediente hace esponjar el pan tradicional?",
+        "opciones": ["Levadura", "Maicena", "Vainilla", "Gelatina"],
+        "correcta": 0
+    },
+    {
+        "tema": "comida",
+        "dificultad": "media",
+        "pregunta": "¿Qué estado es famoso por los pastes?",
+        "opciones": ["Hidalgo", "Tlaxcala", "Durango", "Colima"],
+        "correcta": 0
+    },
+    {
+        "tema": "comida",
+        "dificultad": "dificil",
+        "pregunta": "¿De qué planta se extrae principalmente el mezcal espadín?",
+        "opciones": [
+            "Agave angustifolia",
+            "Agave tequilana",
+            "Opuntia ficus-indica",
+            "Yucca filifera"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "comida",
+        "dificultad": "dificil",
+        "pregunta": "¿Cómo se llama el hongo del maíz muy apreciado en la cocina mexicana?",
+        "opciones": ["Huitlacoche", "Escamol", "Chinicuil", "Romerito"],
+        "correcta": 0
+    },
+    {
+        "tema": "comida",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué son los escamoles?",
+        "opciones": [
+            "Larvas y pupas de hormiga",
+            "Gusanos de maguey",
+            "Huevecillos de mosco acuático",
+            "Semillas de calabaza"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "comida",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué especia se obtiene de los botones florales secos de un árbol tropical?",
+        "opciones": ["Clavo de olor", "Comino", "Pimienta negra", "Cúrcuma"],
+        "correcta": 0
+    },
+    {
+        "tema": "comida",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué es el wasabi auténtico?",
+        "opciones": [
+            "Un rizoma rallado",
+            "Una semilla molida",
+            "Un alga seca",
+            "Un chile fermentado"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "comida",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué bebida fermentada se obtiene del aguamiel?",
+        "opciones": ["Pulque", "Tepache", "Pozol", "Tejuino"],
+        "correcta": 0
+    },
+    {
+        "tema": "cultura mexicana",
+        "dificultad": "facil",
+        "pregunta": "¿Qué día se celebra el Grito de Independencia por la noche?",
+        "opciones": [
+            "15 de septiembre",
+            "20 de noviembre",
+            "5 de mayo",
+            "24 de febrero"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "cultura mexicana",
+        "dificultad": "facil",
+        "pregunta": "¿Qué pan se prepara para las ofrendas de noviembre?",
+        "opciones": ["Pan de muerto", "Concha", "Rosca de Reyes", "Cuernito"],
+        "correcta": 0
+    },
+    {
+        "tema": "cultura mexicana",
+        "dificultad": "facil",
+        "pregunta": "¿Qué figura se esconde dentro de la Rosca de Reyes?",
+        "opciones": [
+            "Un muñeco del Niño Dios",
+            "Una moneda de oro",
+            "Una estrella",
+            "Un anillo"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "cultura mexicana",
+        "dificultad": "facil",
+        "pregunta": "¿Qué juego de cartas con imágenes se juega marcando con frijoles?",
+        "opciones": ["Lotería", "Conquián", "Dominó", "Serpientes y escaleras"],
+        "correcta": 0
+    },
+    {
+        "tema": "cultura mexicana",
+        "dificultad": "facil",
+        "pregunta": "¿Qué prenda masculina de ala ancha acompaña el traje de charro?",
+        "opciones": ["Sombrero", "Boina", "Paliacate", "Sarape"],
+        "correcta": 0
+    },
+    {
+        "tema": "cultura mexicana",
+        "dificultad": "media",
+        "pregunta": "¿Qué día se acostumbra comer tamales por haber sacado el muñeco de la rosca?",
+        "opciones": [
+            "2 de febrero",
+            "6 de enero",
+            "12 de diciembre",
+            "25 de diciembre"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "cultura mexicana",
+        "dificultad": "media",
+        "pregunta": "¿Qué deporte es considerado el deporte nacional de México?",
+        "opciones": ["La charrería", "El fútbol", "El béisbol", "El boxeo"],
+        "correcta": 0
+    },
+    {
+        "tema": "cultura mexicana",
+        "dificultad": "media",
+        "pregunta": "¿De qué estado es típica la Danza de los Viejitos?",
+        "opciones": ["Michoacán", "Nayarit", "Tabasco", "Sonora"],
+        "correcta": 0
+    },
+    {
+        "tema": "cultura mexicana",
+        "dificultad": "media",
+        "pregunta": "¿Qué día se festeja a la Virgen de Guadalupe?",
+        "opciones": [
+            "12 de diciembre",
+            "8 de diciembre",
+            "16 de septiembre",
+            "2 de noviembre"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "cultura mexicana",
+        "dificultad": "media",
+        "pregunta": "¿En qué ciudad se realiza el Festival Internacional Cervantino?",
+        "opciones": [
+            "Guanajuato",
+            "San Miguel de Allende",
+            "Morelia",
+            "Querétaro"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "cultura mexicana",
+        "dificultad": "dificil",
+        "pregunta": "¿En qué estado es tradicional el barro negro de San Bartolo Coyotepec?",
+        "opciones": ["Oaxaca", "Puebla", "Michoacán", "Chiapas"],
+        "correcta": 0
+    },
+    {
+        "tema": "cultura mexicana",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué cerámica vidriada, de tradición poblana y tlaxcalteca, tiene denominación de origen?",
+        "opciones": [
+            "Talavera",
+            "Majólica de Guanajuato",
+            "Barro bruñido",
+            "Mata Ortiz"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "cultura mexicana",
+        "dificultad": "dificil",
+        "pregunta": "¿De qué estado es tradicional el baile de La Bamba?",
+        "opciones": ["Veracruz", "Campeche", "Guerrero", "Tamaulipas"],
+        "correcta": 0
+    },
+    {
+        "tema": "cultura mexicana",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué traje femenino suele acompañar al charro en el Jarabe Tapatío?",
+        "opciones": [
+            "China poblana",
+            "Terno yucateco",
+            "Traje de tehuana",
+            "Huipil chinanteco"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "cultura mexicana",
+        "dificultad": "dificil",
+        "pregunta": "¿En qué año la UNESCO inscribió la cocina tradicional mexicana como patrimonio inmaterial?",
+        "opciones": ["2010", "2003", "2015", "2019"],
+        "correcta": 0
+    },
+    {
+        "tema": "geografia",
+        "dificultad": "facil",
+        "pregunta": "¿En qué continente está Brasil?",
+        "opciones": ["América", "África", "Europa", "Asia"],
+        "correcta": 0
+    },
+    {
+        "tema": "geografia",
+        "dificultad": "facil",
+        "pregunta": "¿Cuál es la capital de España?",
+        "opciones": ["Madrid", "Barcelona", "Sevilla", "Lisboa"],
+        "correcta": 0
+    },
+    {
+        "tema": "geografia",
+        "dificultad": "facil",
+        "pregunta": "¿Qué país está al norte de México?",
+        "opciones": ["Estados Unidos", "Guatemala", "Belice", "Cuba"],
+        "correcta": 0
+    },
+    {
+        "tema": "geografia",
+        "dificultad": "facil",
+        "pregunta": "¿Cuál es la capital de Italia?",
+        "opciones": ["Roma", "Milán", "Venecia", "Nápoles"],
+        "correcta": 0
+    },
+    {
+        "tema": "geografia",
+        "dificultad": "facil",
+        "pregunta": "¿En qué país está la Torre Eiffel?",
+        "opciones": ["Francia", "Bélgica", "Suiza", "Alemania"],
+        "correcta": 0
+    },
+    {
+        "tema": "geografia",
+        "dificultad": "media",
+        "pregunta": "¿Cuál es la capital de Argentina?",
+        "opciones": ["Buenos Aires", "Córdoba", "Montevideo", "Rosario"],
+        "correcta": 0
+    },
+    {
+        "tema": "geografia",
+        "dificultad": "media",
+        "pregunta": "¿Qué océano baña la costa oriental de México a través de sus golfos y mares?",
+        "opciones": ["Atlántico", "Pacífico", "Índico", "Ártico"],
+        "correcta": 0
+    },
+    {
+        "tema": "geografia",
+        "dificultad": "media",
+        "pregunta": "¿En qué país se encuentra el Taj Mahal?",
+        "opciones": ["India", "Pakistán", "Irán", "Nepal"],
+        "correcta": 0
+    },
+    {
+        "tema": "geografia",
+        "dificultad": "media",
+        "pregunta": "¿Cuál es la capital de Egipto?",
+        "opciones": ["El Cairo", "Alejandría", "Luxor", "Giza"],
+        "correcta": 0
+    },
+    {
+        "tema": "geografia",
+        "dificultad": "media",
+        "pregunta": "¿Qué cordillera recorre el oeste de Sudamérica?",
+        "opciones": ["Los Andes", "Los Alpes", "El Himalaya", "Las Rocosas"],
+        "correcta": 0
+    },
+    {
+        "tema": "geografia",
+        "dificultad": "dificil",
+        "pregunta": "¿Cuál es la capital de Turquía?",
+        "opciones": ["Ankara", "Estambul", "Esmirna", "Antalya"],
+        "correcta": 0
+    },
+    {
+        "tema": "geografia",
+        "dificultad": "dificil",
+        "pregunta": "¿Cuál es el desierto cálido más grande del mundo?",
+        "opciones": ["Sahara", "Gobi", "Kalahari", "Atacama"],
+        "correcta": 0
+    },
+    {
+        "tema": "geografia",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué país tiene más islas, según los conteos habitualmente citados?",
+        "opciones": ["Suecia", "Indonesia", "Filipinas", "Japón"],
+        "correcta": 0
+    },
+    {
+        "tema": "geografia",
+        "dificultad": "dificil",
+        "pregunta": "¿Cuál es la capital de Nueva Zelanda?",
+        "opciones": ["Wellington", "Auckland", "Christchurch", "Hamilton"],
+        "correcta": 0
+    },
+    {
+        "tema": "geografia",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué país sudamericano tiene como sede de gobierno La Paz y capital constitucional Sucre?",
+        "opciones": ["Bolivia", "Paraguay", "Perú", "Ecuador"],
+        "correcta": 0
+    },
+    {
+        "tema": "musica",
+        "dificultad": "facil",
+        "pregunta": "¿Con qué objetos se toca normalmente la batería?",
+        "opciones": ["Baquetas", "Arcos", "Púas", "Boquillas"],
+        "correcta": 0
+    },
+    {
+        "tema": "musica",
+        "dificultad": "facil",
+        "pregunta": "¿Qué instrumento de cuerda se toca con un arco y se apoya en el hombro?",
+        "opciones": ["Violín", "Contrabajo", "Arpa", "Mandolina"],
+        "correcta": 0
+    },
+    {
+        "tema": "musica",
+        "dificultad": "facil",
+        "pregunta": "¿Cuántas notas musicales básicas hay, de do a si?",
+        "opciones": ["7", "5", "8", "12"],
+        "correcta": 0
+    },
+    {
+        "tema": "musica",
+        "dificultad": "facil",
+        "pregunta": "¿Qué conjunto mexicano suele vestir de charro y tocar trompetas, violines y guitarrón?",
+        "opciones": ["Mariachi", "Banda sinaloense", "Marimba", "Estudiantina"],
+        "correcta": 0
+    },
+    {
+        "tema": "musica",
+        "dificultad": "facil",
+        "pregunta": "¿Qué cantante estadounidense fue llamado el Rey del Rock and Roll?",
+        "opciones": [
+            "Elvis Presley",
+            "Chuck Berry",
+            "Buddy Holly",
+            "Little Richard"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "musica",
+        "dificultad": "media",
+        "pregunta": "¿De qué país es originario el tango, junto con Uruguay?",
+        "opciones": ["Argentina", "España", "Cuba", "Chile"],
+        "correcta": 0
+    },
+    {
+        "tema": "musica",
+        "dificultad": "media",
+        "pregunta": "¿Qué cantante mexicana era conocida como «La Reina de la Canción Ranchera»?",
+        "opciones": [
+            "Lola Beltrán",
+            "Lucha Villa",
+            "Amalia Mendoza",
+            "Chavela Vargas"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "musica",
+        "dificultad": "media",
+        "pregunta": "¿Qué grupo mexicano canta Oye mi amor?",
+        "opciones": ["Maná", "Café Tacvba", "Caifanes", "Molotov"],
+        "correcta": 0
+    },
+    {
+        "tema": "musica",
+        "dificultad": "media",
+        "pregunta": "¿De qué estado es el grupo Los Tigres del Norte en su origen?",
+        "opciones": ["Sinaloa", "Sonora", "Nuevo León", "Chihuahua"],
+        "correcta": 0
+    },
+    {
+        "tema": "musica",
+        "dificultad": "media",
+        "pregunta": "¿Cuántos músicos forman un cuarteto?",
+        "opciones": ["4", "3", "5", "6"],
+        "correcta": 0
+    },
+    {
+        "tema": "musica",
+        "dificultad": "dificil",
+        "pregunta": "¿Quién compuso la ópera La flauta mágica?",
+        "opciones": ["Mozart", "Verdi", "Rossini", "Wagner"],
+        "correcta": 0
+    },
+    {
+        "tema": "musica",
+        "dificultad": "dificil",
+        "pregunta": "¿Quién compuso Huapango, pieza sinfónica estrenada en 1941?",
+        "opciones": [
+            "José Pablo Moncayo",
+            "Silvestre Revueltas",
+            "Carlos Chávez",
+            "Blas Galindo"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "musica",
+        "dificultad": "dificil",
+        "pregunta": "¿Quién compuso el Bolero, estrenado en 1928?",
+        "opciones": [
+            "Maurice Ravel",
+            "Claude Debussy",
+            "Georges Bizet",
+            "Erik Satie"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "musica",
+        "dificultad": "dificil",
+        "pregunta": "¿Quién compuso Cielito lindo, según la atribución más común?",
+        "opciones": [
+            "Quirino Mendoza y Cortés",
+            "Agustín Lara",
+            "Tata Nacho",
+            "Lorenzo Barcelata"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "musica",
+        "dificultad": "dificil",
+        "pregunta": "¿Quién compuso la canción México lindo y querido?",
+        "opciones": [
+            "Chucho Monge",
+            "José Alfredo Jiménez",
+            "Pepe Guízar",
+            "Rubén Fuentes"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "naturaleza y animales",
+        "dificultad": "facil",
+        "pregunta": "¿Qué animal tiene una trompa larga y grandes orejas?",
+        "opciones": ["Elefante", "Rinoceronte", "Hipopótamo", "Tapir"],
+        "correcta": 0
+    },
+    {
+        "tema": "naturaleza y animales",
+        "dificultad": "facil",
+        "pregunta": "¿Qué animal es famoso por su cuello muy largo?",
+        "opciones": ["Jirafa", "Camello", "Llama", "Cebra"],
+        "correcta": 0
+    },
+    {
+        "tema": "naturaleza y animales",
+        "dificultad": "facil",
+        "pregunta": "¿Cómo se llama la cría de la vaca?",
+        "opciones": ["Becerro", "Potro", "Cordero", "Lechón"],
+        "correcta": 0
+    },
+    {
+        "tema": "naturaleza y animales",
+        "dificultad": "facil",
+        "pregunta": "¿En qué se transforma una oruga después de la metamorfosis?",
+        "opciones": [
+            "Mariposa o polilla",
+            "Escarabajo",
+            "Libélula",
+            "Saltamontes"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "naturaleza y animales",
+        "dificultad": "facil",
+        "pregunta": "¿Qué reptil lleva un caparazón?",
+        "opciones": ["Tortuga", "Iguana", "Cocodrilo", "Camaleón"],
+        "correcta": 0
+    },
+    {
+        "tema": "naturaleza y animales",
+        "dificultad": "media",
+        "pregunta": "¿A qué grupo de animales pertenecen las ballenas?",
+        "opciones": ["Mamíferos", "Peces", "Reptiles", "Anfibios"],
+        "correcta": 0
+    },
+    {
+        "tema": "naturaleza y animales",
+        "dificultad": "media",
+        "pregunta": "¿Qué mariposa migra desde Canadá y Estados Unidos hasta Michoacán?",
+        "opciones": ["Monarca", "Morfo azul", "Cometa", "Pavo real"],
+        "correcta": 0
+    },
+    {
+        "tema": "naturaleza y animales",
+        "dificultad": "media",
+        "pregunta": "¿Cómo se llama el animal que come plantas y carne?",
+        "opciones": ["Omnívoro", "Herbívoro", "Carnívoro", "Insectívoro"],
+        "correcta": 0
+    },
+    {
+        "tema": "naturaleza y animales",
+        "dificultad": "media",
+        "pregunta": "¿Qué felino es el más grande del mundo?",
+        "opciones": ["Tigre", "León", "Jaguar", "Puma"],
+        "correcta": 0
+    },
+    {
+        "tema": "naturaleza y animales",
+        "dificultad": "media",
+        "pregunta": "¿Qué parte de la planta absorbe el agua del suelo?",
+        "opciones": ["La raíz", "La hoja", "La flor", "El fruto"],
+        "correcta": 0
+    },
+    {
+        "tema": "naturaleza y animales",
+        "dificultad": "dificil",
+        "pregunta": "¿De qué color es en realidad la piel del oso polar?",
+        "opciones": ["Negra", "Blanca", "Rosa", "Gris claro"],
+        "correcta": 0
+    },
+    {
+        "tema": "naturaleza y animales",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué ave puede volar hacia atrás de forma sostenida?",
+        "opciones": ["Colibrí", "Golondrina", "Halcón", "Gorrión"],
+        "correcta": 0
+    },
+    {
+        "tema": "naturaleza y animales",
+        "dificultad": "dificil",
+        "pregunta": "¿Cuántos estómagos verdaderos tiene una vaca, aunque dividido en cuatro compartimentos?",
+        "opciones": ["Uno", "Dos", "Tres", "Cuatro"],
+        "correcta": 0
+    },
+    {
+        "tema": "naturaleza y animales",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué especie es el famoso árbol de Santa María del Tule, en Oaxaca?",
+        "opciones": ["Un ahuehuete", "Una ceiba", "Un encino", "Un pino"],
+        "correcta": 0
+    },
+    {
+        "tema": "naturaleza y animales",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué conejo endémico vive en las faldas de volcanes del centro de México?",
+        "opciones": ["Teporingo", "Tlacuache", "Cacomixtle", "Tuza"],
+        "correcta": 0
+    },
+    {
+        "tema": "series y television",
+        "dificultad": "facil",
+        "pregunta": "¿Cómo se llama el perro de Mickey Mouse?",
+        "opciones": ["Pluto", "Goofy", "Snoopy", "Scooby"],
+        "correcta": 0
+    },
+    {
+        "tema": "series y television",
+        "dificultad": "facil",
+        "pregunta": "¿Qué perro resuelve misterios junto a Shaggy?",
+        "opciones": ["Scooby-Doo", "Pluto", "Coraje", "Odie"],
+        "correcta": 0
+    },
+    {
+        "tema": "series y television",
+        "dificultad": "facil",
+        "pregunta": "¿Cómo se llama la hermana bebé de Bart Simpson?",
+        "opciones": ["Maggie", "Lisa", "Patty", "Selma"],
+        "correcta": 0
+    },
+    {
+        "tema": "series y television",
+        "dificultad": "facil",
+        "pregunta": "¿Qué niña viaja con una mochila y un mono llamado Botas?",
+        "opciones": ["Dora", "Lola", "Lucy", "Heidi"],
+        "correcta": 0
+    },
+    {
+        "tema": "series y television",
+        "dificultad": "facil",
+        "pregunta": "¿Cómo se llaman los pequeños seres azules que viven en casas con forma de hongo?",
+        "opciones": [
+            "Los Pitufos",
+            "Los Trolls",
+            "Los Snorkels",
+            "Los Minions"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "series y television",
+        "dificultad": "media",
+        "pregunta": "¿Qué superhéroe de Chespirito usa el «chipote chillón»?",
+        "opciones": [
+            "El Chapulín Colorado",
+            "El Doctor Chapatín",
+            "El Chómpiras",
+            "Chaparrón Bonaparte"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "series y television",
+        "dificultad": "media",
+        "pregunta": "¿Quién interpretó a Don Ramón?",
+        "opciones": [
+            "Ramón Valdés",
+            "Édgar Vivar",
+            "Rubén Aguirre",
+            "Carlos Villagrán"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "series y television",
+        "dificultad": "media",
+        "pregunta": "¿De qué país es la serie La casa de papel?",
+        "opciones": ["España", "Argentina", "México", "Colombia"],
+        "correcta": 0
+    },
+    {
+        "tema": "series y television",
+        "dificultad": "media",
+        "pregunta": "¿Cómo se llama la hermana mayor que intenta delatar a Phineas y Ferb?",
+        "opciones": ["Candace", "Isabella", "Vanessa", "Stacy"],
+        "correcta": 0
+    },
+    {
+        "tema": "series y television",
+        "dificultad": "media",
+        "pregunta": "¿En qué serie aparece el personaje de Eleven?",
+        "opciones": [
+            "Stranger Things",
+            "Dark",
+            "The Umbrella Academy",
+            "Wednesday"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "series y television",
+        "dificultad": "dificil",
+        "pregunta": "¿Quién interpretó a Walter White?",
+        "opciones": [
+            "Bryan Cranston",
+            "Aaron Paul",
+            "Bob Odenkirk",
+            "Dean Norris"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "series y television",
+        "dificultad": "dificil",
+        "pregunta": "¿Cómo se llama la cafetería donde se reúnen los protagonistas de Friends?",
+        "opciones": ["Central Perk", "MacLaren's", "Monk's", "Luke's"],
+        "correcta": 0
+    },
+    {
+        "tema": "series y television",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué comediante creó y protagonizó La familia P. Luche?",
+        "opciones": [
+            "Eugenio Derbez",
+            "Adal Ramones",
+            "Víctor Trujillo",
+            "Omar Chaparro"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "series y television",
+        "dificultad": "dificil",
+        "pregunta": "¿En qué año comenzó la serie animada Los Simpson como programa propio?",
+        "opciones": ["1989", "1987", "1992", "1995"],
+        "correcta": 0
+    },
+    {
+        "tema": "series y television",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué actor mexicano interpretó a El Profesor Jirafales?",
+        "opciones": [
+            "Rubén Aguirre",
+            "Édgar Vivar",
+            "Horacio Gómez Bolaños",
+            "Raúl Padilla"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "tecnologia",
+        "dificultad": "facil",
+        "pregunta": "¿Qué aparato se usa para imprimir documentos en papel?",
+        "opciones": ["Impresora", "Escáner", "Módem", "Proyector"],
+        "correcta": 0
+    },
+    {
+        "tema": "tecnologia",
+        "dificultad": "facil",
+        "pregunta": "¿Qué símbolo se incluye en todas las direcciones de correo electrónico?",
+        "opciones": ["@", "#", "&", "%"],
+        "correcta": 0
+    },
+    {
+        "tema": "tecnologia",
+        "dificultad": "facil",
+        "pregunta": "¿Qué dispositivo permite hablar para que la computadora grabe la voz?",
+        "opciones": ["Micrófono", "Bocina", "Monitor", "Ratón"],
+        "correcta": 0
+    },
+    {
+        "tema": "tecnologia",
+        "dificultad": "facil",
+        "pregunta": "¿Qué aplicación de mensajería tiene como logo un teléfono dentro de un globo verde?",
+        "opciones": ["WhatsApp", "Telegram", "Signal", "Messenger"],
+        "correcta": 0
+    },
+    {
+        "tema": "tecnologia",
+        "dificultad": "facil",
+        "pregunta": "¿Qué pequeño dispositivo se conecta a un puerto para guardar y llevar archivos?",
+        "opciones": ["Memoria USB", "Cable HDMI", "Router", "Cargador"],
+        "correcta": 0
+    },
+    {
+        "tema": "tecnologia",
+        "dificultad": "media",
+        "pregunta": "¿Qué significan las siglas USB en español?",
+        "opciones": [
+            "Bus serie universal",
+            "Unidad de soporte básico",
+            "Sistema único de bits",
+            "Enlace de señal universal"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "tecnologia",
+        "dificultad": "media",
+        "pregunta": "¿Qué sistema operativo para celulares desarrolla Google?",
+        "opciones": ["Android", "iOS", "Symbian", "HarmonyOS"],
+        "correcta": 0
+    },
+    {
+        "tema": "tecnologia",
+        "dificultad": "media",
+        "pregunta": "¿Qué empresa desarrolló el buscador Bing?",
+        "opciones": ["Microsoft", "Yahoo", "Google", "Amazon"],
+        "correcta": 0
+    },
+    {
+        "tema": "tecnologia",
+        "dificultad": "media",
+        "pregunta": "¿Qué significan las siglas PDF en inglés?",
+        "opciones": [
+            "Portable Document Format",
+            "Printed Data File",
+            "Public Digital Folder",
+            "Personal Document File"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "tecnologia",
+        "dificultad": "media",
+        "pregunta": "¿Quién cofundó Apple junto a Steve Jobs y Ronald Wayne?",
+        "opciones": ["Steve Wozniak", "Bill Gates", "Tim Cook", "Paul Allen"],
+        "correcta": 0
+    },
+    {
+        "tema": "tecnologia",
+        "dificultad": "dificil",
+        "pregunta": "¿Cómo se llamó la red precursora de internet?",
+        "opciones": ["ARPANET", "Ethernet", "Intranet", "Usenet"],
+        "correcta": 0
+    },
+    {
+        "tema": "tecnologia",
+        "dificultad": "dificil",
+        "pregunta": "¿Cuántos bytes tiene un kibibyte?",
+        "opciones": ["1024", "1000", "512", "2048"],
+        "correcta": 0
+    },
+    {
+        "tema": "tecnologia",
+        "dificultad": "dificil",
+        "pregunta": "¿Quién fundó Amazon?",
+        "opciones": ["Jeff Bezos", "Elon Musk", "Jack Ma", "Pierre Omidyar"],
+        "correcta": 0
+    },
+    {
+        "tema": "tecnologia",
+        "dificultad": "dificil",
+        "pregunta": "¿En qué sistema de numeración se usan las letras de la A a la F?",
+        "opciones": ["Hexadecimal", "Binario", "Octal", "Decimal"],
+        "correcta": 0
+    },
+    {
+        "tema": "tecnologia",
+        "dificultad": "dificil",
+        "pregunta": "¿Cómo se llamó el primer satélite artificial puesto en órbita?",
+        "opciones": ["Sputnik 1", "Explorer 1", "Vostok 1", "Telstar 1"],
+        "correcta": 0
+    },
+    {
+        "tema": "videojuegos",
+        "dificultad": "facil",
+        "pregunta": "¿Cómo se llama el dinosaurio verde que acompaña a Mario?",
+        "opciones": ["Yoshi", "Rex", "Spyro", "Birdo"],
+        "correcta": 0
+    },
+    {
+        "tema": "videojuegos",
+        "dificultad": "facil",
+        "pregunta": "¿Qué empresa creó la consola Switch?",
+        "opciones": ["Nintendo", "Sony", "Microsoft", "Sega"],
+        "correcta": 0
+    },
+    {
+        "tema": "videojuegos",
+        "dificultad": "facil",
+        "pregunta": "¿En qué juego se lanzan pájaros con una resortera contra cerdos?",
+        "opciones": [
+            "Angry Birds",
+            "Flappy Bird",
+            "Crossy Road",
+            "Fruit Ninja"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "videojuegos",
+        "dificultad": "facil",
+        "pregunta": "¿Qué juego consiste en cortar frutas deslizando el dedo?",
+        "opciones": [
+            "Fruit Ninja",
+            "Candy Crush",
+            "Subway Surfers",
+            "Temple Run"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "videojuegos",
+        "dificultad": "facil",
+        "pregunta": "¿En qué juego móvil de 2016 se atrapan criaturas caminando por la calle con el GPS?",
+        "opciones": ["Pokémon GO", "Ingress", "Clash Royale", "Subway Surfers"],
+        "correcta": 0
+    },
+    {
+        "tema": "videojuegos",
+        "dificultad": "media",
+        "pregunta": "¿Cómo se llama el villano principal, con caparazón, de Super Mario?",
+        "opciones": ["Bowser", "Donkey Kong", "Wario", "King Boo"],
+        "correcta": 0
+    },
+    {
+        "tema": "videojuegos",
+        "dificultad": "media",
+        "pregunta": "¿Qué equidna rojo es rival y aliado de Sonic?",
+        "opciones": ["Knuckles", "Tails", "Shadow", "Silver"],
+        "correcta": 0
+    },
+    {
+        "tema": "videojuegos",
+        "dificultad": "media",
+        "pregunta": "¿Cómo se llama la protagonista de Tomb Raider?",
+        "opciones": ["Lara Croft", "Jill Valentine", "Aloy", "Samus Aran"],
+        "correcta": 0
+    },
+    {
+        "tema": "videojuegos",
+        "dificultad": "media",
+        "pregunta": "¿En qué juego se descubre al impostor dentro de una nave?",
+        "opciones": ["Among Us", "Fall Guys", "Dead Space", "Fortnite"],
+        "correcta": 0
+    },
+    {
+        "tema": "videojuegos",
+        "dificultad": "media",
+        "pregunta": "¿En qué saga de lucha aparecen Ryu y Ken?",
+        "opciones": [
+            "Street Fighter",
+            "Mortal Kombat",
+            "Tekken",
+            "Killer Instinct"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "videojuegos",
+        "dificultad": "dificil",
+        "pregunta": "¿En qué juego el protagonista es Kratos?",
+        "opciones": ["God of War", "Halo", "Gears of War", "Doom"],
+        "correcta": 0
+    },
+    {
+        "tema": "videojuegos",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué empresa creó la saga Resident Evil?",
+        "opciones": ["Capcom", "Konami", "Square Enix", "Bandai Namco"],
+        "correcta": 0
+    },
+    {
+        "tema": "videojuegos",
+        "dificultad": "dificil",
+        "pregunta": "¿Cómo se llamaba Mario en su aparición en Donkey Kong de 1981?",
+        "opciones": ["Jumpman", "Plumber Boy", "Mr. Video", "Luigi"],
+        "correcta": 0
+    },
+    {
+        "tema": "videojuegos",
+        "dificultad": "dificil",
+        "pregunta": "¿Quién creó Minecraft originalmente?",
+        "opciones": [
+            "Markus Persson",
+            "Gabe Newell",
+            "Todd Howard",
+            "Jens Bergensten"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "videojuegos",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué consola de Sega salió en Norteamérica en 1999?",
+        "opciones": ["Dreamcast", "Saturn", "Genesis", "Master System"],
+        "correcta": 0
+    },
+    {
+        "tema": "futbol mexicano",
+        "dificultad": "facil",
+        "pregunta": "¿En qué posición juega el futbolista que puede usar las manos dentro de su área?",
+        "opciones": ["Portero", "Defensa", "Mediocampista", "Delantero"],
+        "correcta": 0
+    },
+    {
+        "tema": "futbol mexicano",
+        "dificultad": "facil",
+        "pregunta": "¿Cómo se apoda a los jugadores del Monterrey?",
+        "opciones": ["Rayados", "Tigres", "Rojinegros", "Zorros"],
+        "correcta": 0
+    },
+    {
+        "tema": "futbol mexicano",
+        "dificultad": "facil",
+        "pregunta": "¿Qué club usa como mascota y apodo a los Tuzos?",
+        "opciones": ["Pachuca", "Atlas", "Necaxa", "Puebla"],
+        "correcta": 0
+    },
+    {
+        "tema": "futbol mexicano",
+        "dificultad": "facil",
+        "pregunta": "¿Qué equipo de Torreón es apodado los Guerreros?",
+        "opciones": [
+            "Santos Laguna",
+            "Mazatlán",
+            "Atlético San Luis",
+            "Dorados"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "futbol mexicano",
+        "dificultad": "facil",
+        "pregunta": "¿Qué equipo es apodado los Gallos Blancos?",
+        "opciones": ["Querétaro", "Puebla", "Atlante", "Toluca"],
+        "correcta": 0
+    },
+    {
+        "tema": "futbol mexicano",
+        "dificultad": "media",
+        "pregunta": "¿Qué colores identifican al Atlas?",
+        "opciones": [
+            "Rojo y negro",
+            "Azul y oro",
+            "Verde y blanco",
+            "Amarillo y azul"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "futbol mexicano",
+        "dificultad": "media",
+        "pregunta": "¿Quién es el máximo goleador histórico de la selección varonil hasta 2025?",
+        "opciones": [
+            "Javier Hernández",
+            "Jared Borgetti",
+            "Raúl Jimenez",
+            "Luis Hernández"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "futbol mexicano",
+        "dificultad": "media",
+        "pregunta": "¿Qué futbolista mexicano saltó entre dos rivales con el balón sujeto entre los pies en Francia 1998?",
+        "opciones": [
+            "Cuauhtémoc Blanco",
+            "Luis Hernández",
+            "Ramón Ramírez",
+            "Alberto García Aspe"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "futbol mexicano",
+        "dificultad": "media",
+        "pregunta": "¿Qué jugador anotó los dos goles de México en la final olímpica de 2012?",
+        "opciones": [
+            "Oribe Peralta",
+            "Giovani dos Santos",
+            "Marco Fabián",
+            "Raúl Jiménez"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "futbol mexicano",
+        "dificultad": "media",
+        "pregunta": "¿En qué club europeo brilló Hugo Sánchez al ganar cinco ligas consecutivas?",
+        "opciones": [
+            "Real Madrid",
+            "Barcelona",
+            "Atlético de Madrid",
+            "Juventus"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "futbol mexicano",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué portero mexicano fue el primer futbolista en jugar cinco Mundiales?",
+        "opciones": [
+            "Antonio Carbajal",
+            "Jorge Campos",
+            "Ignacio Calderón",
+            "Oswaldo Sánchez"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "futbol mexicano",
+        "dificultad": "dificil",
+        "pregunta": "¿Quién anotó el famoso gol de media tijera contra Bulgaria en 1986?",
+        "opciones": [
+            "Manuel Negrete",
+            "Hugo Sánchez",
+            "Fernando Quirarte",
+            "Luis Flores"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "futbol mexicano",
+        "dificultad": "dificil",
+        "pregunta": "¿En qué país ganó México su primer Mundial Sub-17, en 2005?",
+        "opciones": ["Perú", "Nigeria", "Finlandia", "Corea del Sur"],
+        "correcta": 0
+    },
+    {
+        "tema": "futbol mexicano",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué selección eliminó a México en penales en cuartos de final en 1986?",
+        "opciones": ["Alemania Federal", "Argentina", "Bulgaria", "Italia"],
+        "correcta": 0
+    },
+    {
+        "tema": "futbol mexicano",
+        "dificultad": "dificil",
+        "pregunta": "¿En qué torneo corto rompió el Atlas una sequía de 70 años sin título de liga?",
+        "opciones": [
+            "Apertura 2021",
+            "Clausura 2019",
+            "Apertura 2017",
+            "Clausura 2023"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "deportistas mexicanos",
+        "dificultad": "facil",
+        "pregunta": "¿En qué deporte destacó Paola Espinosa?",
+        "opciones": ["Clavados", "Gimnasia", "Natación", "Tiro con arco"],
+        "correcta": 0
+    },
+    {
+        "tema": "deportistas mexicanos",
+        "dificultad": "facil",
+        "pregunta": "¿En qué deporte destacó Rafael Márquez?",
+        "opciones": ["Fútbol", "Béisbol", "Básquetbol", "Boxeo"],
+        "correcta": 0
+    },
+    {
+        "tema": "deportistas mexicanos",
+        "dificultad": "facil",
+        "pregunta": "¿Qué deporte practica Donovan Carrillo?",
+        "opciones": [
+            "Patinaje artístico",
+            "Esquí alpino",
+            "Gimnasia",
+            "Ciclismo"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "deportistas mexicanos",
+        "dificultad": "facil",
+        "pregunta": "¿En qué disciplina destacó Ernesto Canto?",
+        "opciones": ["Caminata", "Maratón", "Salto de altura", "Natación"],
+        "correcta": 0
+    },
+    {
+        "tema": "deportistas mexicanos",
+        "dificultad": "facil",
+        "pregunta": "¿Qué deporte practica Isaac del Toro?",
+        "opciones": ["Ciclismo", "Tenis", "Golf", "Atletismo"],
+        "correcta": 0
+    },
+    {
+        "tema": "deportistas mexicanos",
+        "dificultad": "media",
+        "pregunta": "¿Qué lanzador mexicano consiguió el último out de la Serie Mundial 2020?",
+        "opciones": [
+            "Julio Urías",
+            "Víctor González",
+            "Fernando Valenzuela",
+            "José Urquidy"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "deportistas mexicanos",
+        "dificultad": "media",
+        "pregunta": "¿Quién ganó plata en judo en París 2024?",
+        "opciones": [
+            "Prisca Awiti",
+            "Vanessa Zambotti",
+            "Lenia Ruvalcaba",
+            "Edna Carrillo"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "deportistas mexicanos",
+        "dificultad": "media",
+        "pregunta": "¿Qué boxeador ganó medalla de plata en París 2024?",
+        "opciones": [
+            "Marco Verde",
+            "Óscar Valdez",
+            "Misael Rodríguez",
+            "Cristian Bejarano"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "deportistas mexicanos",
+        "dificultad": "media",
+        "pregunta": "¿Qué arquera ganó plata individual en Londres 2012?",
+        "opciones": [
+            "Aída Román",
+            "Mariana Avitia",
+            "Alejandra Valencia",
+            "Ana Paula Vázquez"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "deportistas mexicanos",
+        "dificultad": "dificil",
+        "pregunta": "¿Quién fue el primer mexicano en jugar en la NBA?",
+        "opciones": [
+            "Horacio Llamas",
+            "Eduardo Nájera",
+            "Gustavo Ayón",
+            "Jorge Gutiérrez"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "deportistas mexicanos",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué corredor ganó el Maratón de Nueva York en 1994 pese a equivocar brevemente el camino?",
+        "opciones": [
+            "Germán Silva",
+            "Andrés Espinosa",
+            "Benjamín Paredes",
+            "Arturo Barrios"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "deportistas mexicanos",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué ciclista ganó plata en la carrera por puntos en Atenas 2004?",
+        "opciones": [
+            "Belem Guerrero",
+            "Nancy Contreras",
+            "Daniela Campuzano",
+            "Yareli Salazar"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "deportistas mexicanos",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué marchista ganó el oro en los 50 km en Los Ángeles 1984?",
+        "opciones": [
+            "Raúl González",
+            "Ernesto Canto",
+            "Daniel Bautista",
+            "Carlos Mercenario"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "deportistas mexicanos",
+        "dificultad": "dificil",
+        "pregunta": "¿Quién ganó plata en los 20 km de marcha en Sídney 2000?",
+        "opciones": [
+            "Noé Hernández",
+            "Bernardo Segura",
+            "Joel Sánchez",
+            "Eder Sánchez"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "lucha libre mexicana",
+        "dificultad": "facil",
+        "pregunta": "¿Cómo se llama el espacio rodeado de cuerdas donde combaten los luchadores?",
+        "opciones": ["Cuadrilátero", "Diamante", "Duela", "Tatami"],
+        "correcta": 0
+    },
+    {
+        "tema": "lucha libre mexicana",
+        "dificultad": "facil",
+        "pregunta": "¿Cuántas caídas suele necesitar un bando para ganar una lucha clásica?",
+        "opciones": ["2", "1", "3", "4"],
+        "correcta": 0
+    },
+    {
+        "tema": "lucha libre mexicana",
+        "dificultad": "facil",
+        "pregunta": "¿Cómo se le llama a la lucha en la que varios participan todos contra todos?",
+        "opciones": [
+            "Batalla campal",
+            "Mano a mano",
+            "Relevos sencillos",
+            "Relevos australianos"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "lucha libre mexicana",
+        "dificultad": "facil",
+        "pregunta": "¿Qué personaje de la AAA es famoso por su atuendo de esqueleto?",
+        "opciones": ["La Parka", "Psycho Clown", "Octagón", "Máscara Sagrada"],
+        "correcta": 0
+    },
+    {
+        "tema": "lucha libre mexicana",
+        "dificultad": "facil",
+        "pregunta": "¿Quién cuenta hasta tres para decretar una caída por toque de espaldas?",
+        "opciones": ["El réferi", "El anunciador", "El mánager", "El médico"],
+        "correcta": 0
+    },
+    {
+        "tema": "lucha libre mexicana",
+        "dificultad": "media",
+        "pregunta": "¿Qué luchador mexicano-estadounidense popularizó en la WWE el movimiento 619?",
+        "opciones": ["Rey Mysterio", "Alberto del Río", "Andrade", "Kalisto"],
+        "correcta": 0
+    },
+    {
+        "tema": "lucha libre mexicana",
+        "dificultad": "media",
+        "pregunta": "¿Cómo se le llama al lance en que un luchador se arroja entre las cuerdas hacia fuera del ring?",
+        "opciones": ["Tope suicida", "Quebradora", "Candado", "Tirabuzón"],
+        "correcta": 0
+    },
+    {
+        "tema": "lucha libre mexicana",
+        "dificultad": "media",
+        "pregunta": "¿Con qué nombre llegó Místico a la WWE?",
+        "opciones": ["Sin Cara", "Kalisto", "Hunico", "Lince Dorado"],
+        "correcta": 0
+    },
+    {
+        "tema": "lucha libre mexicana",
+        "dificultad": "media",
+        "pregunta": "¿Cómo se les llama a las luchas de dos contra dos?",
+        "opciones": [
+            "Relevos sencillos",
+            "Relevos atómicos",
+            "Relevos australianos",
+            "Mano a mano"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "lucha libre mexicana",
+        "dificultad": "media",
+        "pregunta": "¿Qué pequeña mascota acompañaba a Tinieblas?",
+        "opciones": ["Alushe", "KeMonito", "Mascarita Sagrada", "Microman"],
+        "correcta": 0
+    },
+    {
+        "tema": "lucha libre mexicana",
+        "dificultad": "dificil",
+        "pregunta": "¿A qué luchador le quitó el Santo la máscara en una célebre lucha de 1952?",
+        "opciones": [
+            "Black Shadow",
+            "Blue Demon",
+            "Gori Guerrero",
+            "Cavernario Galindo"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "lucha libre mexicana",
+        "dificultad": "dificil",
+        "pregunta": "¿Quién perdió la máscara ante Psycho Clown en Triplemanía XXV?",
+        "opciones": [
+            "Dr. Wagner Jr.",
+            "L.A. Park",
+            "Pentagón Jr.",
+            "El Hijo del Fantasma"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "lucha libre mexicana",
+        "dificultad": "dificil",
+        "pregunta": "¿Quién perdió la máscara ante Atlantis en el aniversario 81 del CMLL?",
+        "opciones": [
+            "Último Guerrero",
+            "Villano III",
+            "Volador Jr.",
+            "La Sombra"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "lucha libre mexicana",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué día se celebra en México el Día Nacional de la Lucha Libre y del Luchador Profesional?",
+        "opciones": [
+            "21 de septiembre",
+            "23 de octubre",
+            "12 de diciembre",
+            "30 de abril"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "lucha libre mexicana",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué apodo tenía Pedro Aguayo, «el Perro»?",
+        "opciones": [
+            "El Can de Nochistlán",
+            "El Ángel Blanco",
+            "La Fiera de Jalisco",
+            "El Mastín de Durango"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "artistas mexicanos",
+        "dificultad": "facil",
+        "pregunta": "¿Quién compuso la canción Amor eterno?",
+        "opciones": [
+            "Juan Gabriel",
+            "José José",
+            "Marco Antonio Solís",
+            "Joan Sebastian"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "artistas mexicanos",
+        "dificultad": "facil",
+        "pregunta": "¿Qué comediante era conocido por su personaje de pachuco?",
+        "opciones": ["Tin Tan", "Cantinflas", "Capulina", "Clavillazo"],
+        "correcta": 0
+    },
+    {
+        "tema": "artistas mexicanos",
+        "dificultad": "facil",
+        "pregunta": "¿Qué actriz y cantante es conocida como «la Novia de América»?",
+        "opciones": [
+            "Angélica María",
+            "Verónica Castro",
+            "Lucía Méndez",
+            "Daniela Romo"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "artistas mexicanos",
+        "dificultad": "facil",
+        "pregunta": "¿Qué cantante mexicana es apodada «la Chica Dorada»?",
+        "opciones": ["Paulina Rubio", "Thalía", "Gloria Trevi", "Fey"],
+        "correcta": 0
+    },
+    {
+        "tema": "artistas mexicanos",
+        "dificultad": "facil",
+        "pregunta": "¿Qué comediante mexicana creó el personaje de La India María?",
+        "opciones": [
+            "María Elena Velasco",
+            "Consuelo Duval",
+            "Carmen Salinas",
+            "Sara García"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "artistas mexicanos",
+        "dificultad": "media",
+        "pregunta": "¿Qué actor mexicano protagonizó la película Macario (1960)?",
+        "opciones": [
+            "Ignacio López Tarso",
+            "Pedro Armendáriz",
+            "Arturo de Córdova",
+            "David Silva"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "artistas mexicanos",
+        "dificultad": "media",
+        "pregunta": "¿Qué cineasta dirigió La forma del agua?",
+        "opciones": [
+            "Guillermo del Toro",
+            "Alfonso Cuarón",
+            "Alejandro G. Iñárritu",
+            "Carlos Carrera"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "artistas mexicanos",
+        "dificultad": "media",
+        "pregunta": "¿Qué actriz nacida en México ganó el Óscar a mejor actriz de reparto por 12 años de esclavitud?",
+        "opciones": [
+            "Lupita Nyong'o",
+            "Salma Hayek",
+            "Yalitza Aparicio",
+            "Adriana Barraza"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "artistas mexicanos",
+        "dificultad": "media",
+        "pregunta": "¿Quién compuso «Caminos de Guanajuato»?",
+        "opciones": [
+            "José Alfredo Jiménez",
+            "Tomás Méndez",
+            "Cuco Sánchez",
+            "Rubén Fuentes"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "artistas mexicanos",
+        "dificultad": "media",
+        "pregunta": "¿Qué actriz fue conocida como «la abuelita del cine mexicano»?",
+        "opciones": [
+            "Sara García",
+            "Prudencia Griffell",
+            "Emma Roldán",
+            "Carmen Montejo"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "artistas mexicanos",
+        "dificultad": "dificil",
+        "pregunta": "¿Quién fue el director de fotografía destacado del Cine de Oro que colaboró con Emilio Fernández?",
+        "opciones": [
+            "Gabriel Figueroa",
+            "Alex Phillips",
+            "Agustín Jiménez",
+            "Jack Draper"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "artistas mexicanos",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué película mexicana ganó el Grand Prix en Cannes en 1946?",
+        "opciones": [
+            "María Candelaria",
+            "Enamorada",
+            "Nosotros los pobres",
+            "Allá en el Rancho Grande"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "artistas mexicanos",
+        "dificultad": "dificil",
+        "pregunta": "¿Quién compuso «Cucurrucucú paloma»?",
+        "opciones": [
+            "Tomás Méndez",
+            "José Alfredo Jiménez",
+            "Cuco Sánchez",
+            "Álvaro Carrillo"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "artistas mexicanos",
+        "dificultad": "dificil",
+        "pregunta": "¿Quién compuso «Solamente una vez»?",
+        "opciones": [
+            "Agustín Lara",
+            "Gonzalo Curiel",
+            "Gabriel Ruiz",
+            "Luis Arcaraz"
+        ],
+        "correcta": 0
+    },
+    {
+        "tema": "artistas mexicanos",
+        "dificultad": "dificil",
+        "pregunta": "¿Qué fotógrafo mexicano tomó la imagen Obrero en huelga, asesinado?",
+        "opciones": [
+            "Manuel Álvarez Bravo",
+            "Héctor García",
+            "Nacho López",
+            "Agustín Víctor Casasola"
         ],
         "correcta": 0
     }
